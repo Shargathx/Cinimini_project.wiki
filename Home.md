@@ -1,4 +1,4 @@
-Tarkvaraarenduse projekt 2026 - Martin Saareväli, Carolina Treu, Roland Piperal, Õnne_Elisabeth Maripu, Anette Aruorg
+Tarkvaraarenduse projekt 2026 - Martin Saareväli, Carolina Treu, Roland Piperal, Õnne-Elisabeth Maripu, Anette Aruorg
 
 # Sissejuhatus
 
