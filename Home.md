@@ -3,7 +3,7 @@ Tarkvaraarenduse projekt 2026 - Martin Saareväli, Carolina Treu, Roland Piperal
 # Sissejuhatus
 
 
-## ETTEVALMISTUSED PROJEKTIKS / PRAKTIKAKS
+## ETTEVALMISTUSED PROJEKTIKS / PRAKTIKAKS#
 1. nädal (kuupäevad) -
 
 [MARTIN] [ROLAND] [ANETTE] [ÕNNE] [CAROLINA]
