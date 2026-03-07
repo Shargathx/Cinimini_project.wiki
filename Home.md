@@ -3,7 +3,7 @@ Tarkvaraarenduse projekt 2026 - Martin Saareväli, Carolina Treu, Roland Piperal
 # Sissejuhatus
 
 
-
+ETTEVALMISTUSED PROJEKTIKS / PRAKTIKAKS## 
 
 
 ## ARENDUS# 
