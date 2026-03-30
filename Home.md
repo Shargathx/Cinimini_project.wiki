@@ -4,7 +4,58 @@ Tarkvaraarenduse projekt 2026 - Martin Saareväli, Carolina Treu, Roland Piperal
 
 
 ## ETTEVALMISTUSED PROJEKTIKS / PRAKTIKAKS#
-1. nädal (kuupäevad) -
+1. nädal (02.02 - 08.02) -
+
+
+2. nädal (09.02 - 15.02) -
+
+Tiimi liikmed on Anette Aruorg, Carolina Treu, Õnne-Elisabeth Maripu ja Roland Piperal ja juht Martin Saareväli. Tiimi esialgu panime kokku mina, Anette ja Õnne, kuna eelnev grupitöö sujus meil hästi ning seejärel leidis Anette meile lisaks kaks liiget. Leida oli veel vaja vähemalt ühte tarkvaraarendajat, lõpuks saime kaks. Algul pakkus Anette välja, et ta võib grupijuht olla, Martin aga sai meie grupijuhiks pärast arutlust, kus tuli välja, et tal on projekti arendamisega varasem kogemus. Siis küll mitte juhina, mistõttu nüüd oleks ta huvitatud ka juhi positsioonilt asja läbi viima. Esialgsed tutvused tehtud, tundus meil hea grupp koos olevat.
+
+
+Projekti teema valik algas sellest, et kõik liikmed said kõikidest teemadest ülevaate. Seejärel kirjutasime üksteisele endale sobivad variandid ja leidsime, et kõigil oli märgitud teema “audiovisuaalne kirjaoskus”. Pärast arutlust otsustasime, et kuna kõik on selle ülesande valikuga ühel meelel, siis oleks see kõige õigem valik. Samuti tundus see sellise teemana, millest kõik grupi liikmed vähemalt enam-vähem teadlikud on. Isiklikult valisin selle põhimõttel, et see tundus mulle tuttav ning samuti oluline teema, millest võiks projekti teha.
+
+
+3. nädal (16.02 - 22.02) -
+
+Kliendiga kontakteerus meie rühma juht Martin. Pärast kirjutamist saime üsna pea ka temaga kohtumise aja paika. Selleks olime peaaegu terve meeskonnaga kohal. Enne vestlust oli meil projektiga seoses väga palju küsimusi, kuna see tundus natuke segane ja me polnud päris kindlad, mida klient ootab. Küsimusi tekkis näiteks sellega, mida klient “meedia” ja “audiovisuaalse kirjaoskuse” all mõtleb, sellega, kes täpselt seda mängu kasutama hakkab ja mis viisil, ning samuti, milline mäng visuaalselt välja peaks nägema. Vestluse ajal muutus projekti ettekujutus suuresti, kuna saime vastused oma esmastele küsimustele. Saime teada, et see ei ole traditsiooniline mäng, kus loetakse punkte ja elusid, vaid hoopis õpetajale mõeldud töövahend, mida kasutades ta demonstreerib õpilastele, kuidas meedia inimesi mõjutab. Saime ka teada kliendi esmaseid mõtteid kujunduse ja funktsionaalsuste osas. 
+
+Üldiselt on klient projekti suhtes väga paindlik ning on hea meelega nõus arvestama meie mõtetega projekti suhtes. Kuna see projekt oli juba varasemalt alustatud, kuid hiljem pooleli jäänud, siis saime ka näha nende algseid ideid ja mõndasid kujundusi. Kliendiga suhtlus ja koostöö sujus hästi ning saame edaspidi hakata projekti esmase arendusega tegelema. Mõtlesime enne kliendiga kokku saamist ühiselt välja küsimused, mida temalt küsida, tänu millele olime vestluse jaoks ettevalmistunud. Huvitav oli aga see, et kliendi enda jutu käigus saime juba paljudele küsimustele vastused. 
+
+
+4. nädal (02.03 - 08.03) -
+
+Tegelesime järjekordselt interaktsioonidisaini ja infosüsteemide koduste ülesannetega. Infosüsteemide tunni jaoks pidime seekord tegema peamised kasutajate lood, funktsionaalsed nõuded, mittefunktsionaalsed nõuded, aksepteerimiskriteeriumid, ja skoobi määratlust. Interaktsioonidisaini tunni praktika jaoks jätkasime stsenaariumite kirjeldamise ja persoonade intervjuude läbiviimisega. Samuti on backendi jaoks esmased ülesanded olemas ja jagatud, millega tegelevad Martin ja Roland. Õnne, Anete ja mina tegelesime disaini prototüüpimisega. Disaini poolest leppisime esmases prototüübis kokku ja näitasime seda ka intervjueeritavatele. Samuti tegime grupiga kõne, et arutada, mis meil siiani valmis on ja millega seoses on tekkinud küsimusi.
+
+
+Eelmisel nädalal plaanisime jällegi kodused ülesanded valmis saada ning samuti esmane prototüüp valmis saada.  Need said meil ilusti tehtud ja probleeme ei tekkinud. Küsimusi tekkis aga litsentside osas ja veebis kuvatavate meedia elementide autoriõiguste osas(taustapilt, ikoonid). Nimelt ei teadnud me, millist litsentsi meie projekt saab üldiselt kasutada, kuna see sisaldab Eesti filmidest/multikatest pärit teoseid, lisaks ka muid fotosid. Meediaelementide osas polnud me kindlad, kas tohime kasutada Canva ja Figma keskkonnast pärit kujundusi või peame need ise looma. Järgmiseks nädalaks tuleb samuti infosüsteemide kodutööd valmis saada ja arendusega tegeleda. 
+
+
+Tegemata ei jäänud meil midagi, kuid tuli ette takistavaid aspekte. Alguses oli probleem, et me ei leia piisavalt intervjueeritavaid, sest meie sihtgrupp on üsna spetsiifiline. Üheks inimeste grupiks olid õpetajaid ja/või lasteaiakasvatajaid erinevates tööštaasides/vanustes, kes õpetavad lapsi vanusest  6 kuni 13. Kuna oli koolivaheaeg, siis oli keeruline nendega ühendust saada. Lisaks oli keeruline leida aega grupikõne jaoks, mis kõigile liikmetele sobiks. 
+
+
+Rõõmustav on see, et oleme oma ülesannetega järjel ja grupitöö sujub, oleme suutnud omavahel ülesanded korralikult ära jagada ja teha. Hea on mõelda, et visioon meie projektist on enam-vähem paigas. Järgmisel nädalal proovime samuti tööülesanded korralikult ära jagada ja võib-olla rohkem ühiselt üksteisega arutada.
+
+
+5. nädal (09.03 - 15.03) - 
+
+Sellel nädalal oli infosüsteemide koduseks ülesandeks bpmn diagrammide/mudelite koostamine. Kokku tegime diagrammid uue mängu alustamisest, mängu lisamisest, mängu muutmisest, mängu jagamisest ja mängu kustutamisest. Mina tegin mudeli mängu muutmisest. Interaktsioonisainiks saime 09.03 praktikumi jaoks stsenaariumid ja persoonad valmis ning praktikumi ajal tegelesime uue teemaga: infoarhitektuur ehk kasutajalood ja voodiagrammi tegemine. Suurema osa sellest saime grupiga juba tunni ajal valmis, mõned detailid oli vaja veel hiljem teha. Mina osalesin vähem kasutajalugude ülesehituse arutluses, kuid rohkem kasutajalugude tegemisel ja voodiagrammi koostamisel. Sain ka oma Intelli J korda ja tööle Martini abiga.
+
+
+Eelmisel nädalal plaanitu (infosüsteemide ja interaktsioonidisaini kodutöö) saime kenasti tehtud ja erilisi takistusi seejuures ei tekkinud. Pigem tekitas natuke muret Intelli J korda saamine, kuna mul isiklikult sellega kogemust ei ole ja programm andis erroreid, kuid pärast natukest pusimist saime selle ka minul tööle ja sain ka selle keskkonnaga veidi tuttavamaks. Rõõmustav on see, et meeskond on abivalmis ja keegi liikmetest ei kao ära, kui midagi vaja tehtud saada või millegagi abi saada. Järgmiseks nädalaks tuleb järjekordselt infosüsteemide kodutöö valmis saada ja järgmise kahe nädalaga interaktsioonidisaini praktikumi ülesanne valmis saada. Samuti hakkame frontendis vaikselt ka arendusega tegelema. 
+
+
+6. nädal (16.03 - 22.03) -
+
+See nädal oli infosüsteemide tunni jaoks vaja teha kasutajalood ja voodiagramm. Need aga olime juba interaktsioonidisaini praktikas valmis teinud, tänu millele saime neid samu ka infosüsteemide tunni jaoks kasutada. Ka kliendiga vestlesime see nädal. Peamiselt vaatasime koos kliendiga esmase prototüübi üle, kus ta jagas meiega oma mõtteid ning samuti rääkisime litsentsidest ja keskkonnast, kus õppemäng lõpuks peaks olema. Prototüübi osas oli kliendil  paar mõtet, mida võiks muuta, kuid üldiselt oli ta rahul meie lahendusega. Saime teada, et saame siiski creative commons litsentsi kasutada ning tema olemasoleval WordPressi veebilehel mängu hostida(?). Samuti tegime mina, Anette ja Õnne omavahel kõne, kus aitasime üksteisel erinevaid programme seadistada ning arutasime veidi ka frontendi arenduse teemal.
+
+
+See nädal said kodused ülesanded lahendatud veelgi lihtsamalt, kuna tundide teemad kattusid. Ka projektiga liikusime edasi ning selles osas väga takistusi ei tekkinud. Samas on üleval väike ärevus arenduse kohta, kuna mina, Anette ja Õnne ei oma erilist varasemat kogemust sellise projekti läbi viimisega. Õnneks aga leidis Anette ühe tasuta kursuse Reacti õppimiseks ja üritan ise ka muu arendusega seonduvat iseseisvalt õppida. Taaskord on abiks see, et meil on väga abivalmid meeskonnaliikmed. Järgmisel nädalal proovime hakata frontendi arendusega tegelema, sellega seoses plaanime meeskonnaga ka mõned täpsustavad vestlused teha.
+
+
+7. nädal (23.03 - 29.03) - 
+
+8. nädal (30.03 - 05.04) - 
+
 
 [MARTIN] [ROLAND] [ANETTE] [ÕNNE] [CAROLINA]
 
