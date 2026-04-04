@@ -6,7 +6,7 @@ Tarkvaraarenduse projekt 2026 - Martin Saareväli, Carolina Treu, Roland Piperal
 ## ETTEVALMISTUSED PROJEKTIKS / PRAKTIKAKS#
 1. nädal (02.02 - 08.02) -
 
-Tiimis on Martin Saareväli, Roland Piperal, Õnne-Elisabeth Maripu, Anette Aruorg ja Carolina Treu. Martin on meie tiimi juht ja koos Rolandiga tegelevad nemad peamiselt back-endiga. Õnne, Anette ja Carolina tegelevad front-endiga ja disainiga. Carolina peab ka edaspidi päevikut. 
+Tiimis on tarkvaraarendusest Martin Saareväli, Roland Piperal ning interaktsioonidisainist Õnne-Elisabeth Maripu, Anette Aruorg ja Carolina Treu. Martin on meie tiimi juht ja koos Rolandiga tegelevad nemad peamiselt back-endiga. Õnne, Anette ja Carolina tegelevad front-endiga ja disainiga. Carolina peab ka edaspidi päevikut. 
 
 
 Projekti pealkirjaks on “Õpetajale ja huvijuhile mõeldud õppemäng audiovisuaalse kirjaoskuse õpetamiseks”. Planeeritav lahendus on veebipõhine keskkond, kus õpetaja saab valida erinevate kategooriate (heli, pilt, video) vahel ning käivitada sobiva õppemängu või tegevuse. Mängude eesmärk ei ole üksnes vastuste õigsuse kontroll, vaid arutelu ja refleksiooni soodustamine ja julgustamine. Näiteks võimaldab pildiga seotud tegevus muuta selle visuaalseid omadusi (nt värv), mille järel saab õpetaja suunata õpilasi arutlema, kuidas muudatus mõjutas tähendust või emotsiooni. Selline lähenemine toetab kriitilise mõtlemise arengut ning aitab lastel teadlikumalt suhestuda ümbritseva meediakeskkonnaga. (kirjeldus on võetud meie interaktsioonidisaini kursuse projektist)
