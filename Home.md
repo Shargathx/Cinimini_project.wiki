@@ -58,10 +58,15 @@ See nädal said kodused ülesanded lahendatud veelgi lihtsamalt, kuna tundide te
 Kuna sellel nädalal oli tegemist vahenädalaga, siis infosüsteemides ja interaktsioonidisainis meil ülesandeid ei antud. Seega saime rohkem oma projekti arendusliku poolega tegeleda. Üks asi, mis oli suureks kasuks, oli Reacti tasuta kursuse tegemine. Meie projekti koodi kirjutamiseks otsustasime kasutada Reacti. Kuna tarkvaraarendajatele seda õpetati, olid Martin ja Roland sellega tuttavad. Interaktsioonidisainis seda me pole õppinud, seega otsustasime läbida tasuta Reacti kursuse, mis aitas suuresti projekti ülesehitust paremini mõista ning koodi kirjutada. Kuna Anette oli selle kursusega jõudnud juba piisavalt kaugele, sai ta hakata front-endi arendusega tegelema. Ka Martin ja Roland olid juba front-endis mõndasid asju programmeerinud. 
 
 
-Üldiselt sai kõik eelmisel nädalal plaanitu tehtud. Arendusega tegelesime edasi, nagu plaanitud ning õppisime lisaks iseseisvalt. Küll aga oleme pisut ajast maas seoses arendusega, võrreldes sellega, mida me algselt plaanisime. Üks põhjustest on kindlasti enamuse liikmete varasema kogemuse puudumine seoses suurema projektiga. Õnneks aga täiendame üksteist kohtades, kus teised ei oska ning oleme valmis vastavaid teadmisi juurde õppima.
+Üldiselt sai kõik eelmisel nädalal plaanitu tehtud. Arendusega tegelesime edasi, nagu plaanitud ning õppisime lisaks iseseisvalt. Küll aga oleme pisut ajast maas seoses arendusega, võrreldes sellega, mida me algselt plaanisime. Üks põhjustest on kindlasti enamuse liikmete varasema kogemuse puudumine seoses suurema projektiga. Õnneks aga täiendame üksteist kohtades, kus teised ei oska ning oleme valmis vastavaid teadmisi juurde õppima. Järgmisel nädalal on taas vaja kodutööd valmis saada.
 
 
 8. nädal (30.03 - 05.04) - 
+
+Infosüsteemides oli sellel nädalal vaja teha arhitektuuristiili valik ja põhjendused ning C4 joonised, mis sisaldas süsteemi konteksti, konteinerit, komponenti ja esmast andmemudelit. Interaktsioonidisainiks oli vaja esitada kasutuslood ja voodiagramm, mille saime juba eelmiste praktika tundide ajal põhiliselt valmis. Sellenädalastes praktikatundides tegelesime testülesannete teemade väljamõtlemisega. Testimise jaoks on ka vaja madala tasemega prototüüpi, kuid kuna meil oli juba enne kõrgetasemeline valmis, siis polnud sellega vaja praegu enam tegeleda. Samuti arutasime paari asja seoses disainiga ning kliendiga selles osas, kus meie projekt aset leidma hakkab. Kokkuleppe jäi selline, et klient annab meile oma zone-le ligipääsu. 
+
+
+Eelmisel nädalal plaanitu sai kõik tehtud, ilma suuremate takistusteta. Kodutööd saime kenasti õigel ajal valmis ning nendega eriti probleeme ei tekkinud. Infosüsteemide kodutöö osas tekkis andmemudeli ala-ülesandega seoses küll üks küsimus, kuid pärast õppejõult üle küsimist sai sellega korda. Endiselt oleme siiamaani kõik asjad järjepidevalt ära teinud ning koostöö sujub hästi. Järgmisel nädalal on vaja koostada prototüübi testimise ülesanded ning alustada nende testimisega. 
 
 
 [MARTIN] [ROLAND] [ANETTE] [ÕNNE] [CAROLINA]
