@@ -55,6 +55,12 @@ See nädal said kodused ülesanded lahendatud veelgi lihtsamalt, kuna tundide te
 
 7. nädal (23.03 - 29.03) - 
 
+Kuna sellel nädalal oli tegemist vahenädalaga, siis infosüsteemides ja interaktsioonidisainis meil ülesandeid ei antud. Seega saime rohkem oma projekti arendusliku poolega tegeleda. Üks asi, mis oli suureks kasuks, oli Reacti tasuta kursuse tegemine. Meie projekti koodi kirjutamiseks otsustasime kasutada Reacti. Kuna tarkvaraarendajatele seda õpetati, olid Martin ja Roland sellega tuttavad. Interaktsioonidisainis seda me pole õppinud, seega otsustasime läbida tasuta Reacti kursuse, mis aitas suuresti projekti ülesehitust paremini mõista ning koodi kirjutada. Kuna Anette oli selle kursusega jõudnud juba piisavalt kaugele, sai ta hakata front-endi arendusega tegelema. Ka Martin ja Roland olid juba front-endis mõndasid asju programmeerinud. 
+
+
+Üldiselt sai kõik eelmisel nädalal plaanitu tehtud. Arendusega tegelesime edasi, nagu plaanitud ning õppisime lisaks iseseisvalt. Küll aga oleme pisut ajast maas seoses arendusega, võrreldes sellega, mida me algselt plaanisime. Üks põhjustest on kindlasti enamuse liikmete varasema kogemuse puudumine seoses suurema projektiga. Õnneks aga täiendame üksteist kohtades, kus teised ei oska ning oleme valmis vastavaid teadmisi juurde õppima.
+
+
 8. nädal (30.03 - 05.04) - 
 
 
