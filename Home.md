@@ -3,8 +3,8 @@ Tarkvaraarenduse projekt 2026 - Martin Saareväli, Carolina Treu, Roland Piperal
 # Sissejuhatus
 
 
-## ETTEVALMISTUSED PROJEKTIKS / PRAKTIKAKS#
-###1. nädal (02.02 - 08.02)
+## ETTEVALMISTUSED PROJEKTIKS / PRAKTIKAKS
+### 1. nädal (02.02 - 08.02)
 
 Tiimis on tarkvaraarendusest Martin Saareväli, Roland Piperal ning interaktsioonidisainist Õnne-Elisabeth Maripu, Anette Aruorg ja Carolina Treu. Martin on meie tiimi juht ja koos Rolandiga tegelevad nemad peamiselt back-endiga. Õnne, Anette ja Carolina tegelevad front-endiga ja disainiga. Carolina peab ka edaspidi päevikut. 
 
