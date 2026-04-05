@@ -4,7 +4,7 @@ Tarkvaraarenduse projekt 2026 - Martin Saareväli, Carolina Treu, Roland Piperal
 
 
 ## ETTEVALMISTUSED PROJEKTIKS / PRAKTIKAKS#
-1. nädal (02.02 - 08.02) -
+###1. nädal (02.02 - 08.02)
 
 Tiimis on tarkvaraarendusest Martin Saareväli, Roland Piperal ning interaktsioonidisainist Õnne-Elisabeth Maripu, Anette Aruorg ja Carolina Treu. Martin on meie tiimi juht ja koos Rolandiga tegelevad nemad peamiselt back-endiga. Õnne, Anette ja Carolina tegelevad front-endiga ja disainiga. Carolina peab ka edaspidi päevikut. 
 
@@ -12,7 +12,7 @@ Tiimis on tarkvaraarendusest Martin Saareväli, Roland Piperal ning interaktsioo
 Projekti pealkirjaks on “Õpetajale ja huvijuhile mõeldud õppemäng audiovisuaalse kirjaoskuse õpetamiseks”. Planeeritav lahendus on veebipõhine keskkond, kus õpetaja saab valida erinevate kategooriate (heli, pilt, video) vahel ning käivitada sobiva õppemängu või tegevuse. Mängude eesmärk ei ole üksnes vastuste õigsuse kontroll, vaid arutelu ja refleksiooni soodustamine ja julgustamine. Näiteks võimaldab pildiga seotud tegevus muuta selle visuaalseid omadusi (nt värv), mille järel saab õpetaja suunata õpilasi arutlema, kuidas muudatus mõjutas tähendust või emotsiooni. Selline lähenemine toetab kriitilise mõtlemise arengut ning aitab lastel teadlikumalt suhestuda ümbritseva meediakeskkonnaga. (kirjeldus on võetud meie interaktsioonidisaini kursuse projektist)
 
 
-2. nädal (09.02 - 15.02) -
+###2. nädal (09.02 - 15.02)
 
 Tiimi liikmed on Anette Aruorg, Carolina Treu, Õnne-Elisabeth Maripu ja Roland Piperal ja juht Martin Saareväli. Tiimi esialgu panime kokku mina, Anette ja Õnne, kuna eelnev grupitöö sujus meil hästi ning seejärel leidis Anette meile lisaks kaks liiget. Leida oli veel vaja vähemalt ühte tarkvaraarendajat, lõpuks saime kaks. Algul pakkus Anette välja, et ta võib grupijuht olla, Martin aga sai meie grupijuhiks pärast arutlust, kus tuli välja, et tal on projekti arendamisega varasem kogemus. Siis küll mitte juhina, mistõttu nüüd oleks ta huvitatud ka juhi positsioonilt asja läbi viima. Esialgsed tutvused tehtud, tundus meil hea grupp koos olevat.
 
@@ -20,14 +20,14 @@ Tiimi liikmed on Anette Aruorg, Carolina Treu, Õnne-Elisabeth Maripu ja Roland 
 Projekti teema valik algas sellest, et kõik liikmed said kõikidest teemadest ülevaate. Seejärel kirjutasime üksteisele endale sobivad variandid ja leidsime, et kõigil oli märgitud teema “audiovisuaalne kirjaoskus”. Pärast arutlust otsustasime, et kuna kõik on selle ülesande valikuga ühel meelel, siis oleks see kõige õigem valik. Samuti tundus see sellise teemana, millest kõik grupi liikmed vähemalt enam-vähem teadlikud on. Isiklikult valisin selle põhimõttel, et see tundus mulle tuttav ning samuti oluline teema, millest võiks projekti teha.
 
 
-3. nädal (16.02 - 22.02) -
+###3. nädal (16.02 - 22.02)
 
 Kliendiga kontakteerus meie rühma juht Martin. Pärast kirjutamist saime üsna pea ka temaga kohtumise aja paika. Selleks olime peaaegu terve meeskonnaga kohal. Enne vestlust oli meil projektiga seoses väga palju küsimusi, kuna see tundus natuke segane ja me polnud päris kindlad, mida klient ootab. Küsimusi tekkis näiteks sellega, mida klient “meedia” ja “audiovisuaalse kirjaoskuse” all mõtleb, sellega, kes täpselt seda mängu kasutama hakkab ja mis viisil, ning samuti, milline mäng visuaalselt välja peaks nägema. Vestluse ajal muutus projekti ettekujutus suuresti, kuna saime vastused oma esmastele küsimustele. Saime teada, et see ei ole traditsiooniline mäng, kus loetakse punkte ja elusid, vaid hoopis õpetajale mõeldud töövahend, mida kasutades ta demonstreerib õpilastele, kuidas meedia inimesi mõjutab. Saime ka teada kliendi esmaseid mõtteid kujunduse ja funktsionaalsuste osas. 
 
 Üldiselt on klient projekti suhtes väga paindlik ning on hea meelega nõus arvestama meie mõtetega projekti suhtes. Kuna see projekt oli juba varasemalt alustatud, kuid hiljem pooleli jäänud, siis saime ka näha nende algseid ideid ja mõndasid kujundusi. Kliendiga suhtlus ja koostöö sujus hästi ning saame edaspidi hakata projekti esmase arendusega tegelema. Mõtlesime enne kliendiga kokku saamist ühiselt välja küsimused, mida temalt küsida, tänu millele olime vestluse jaoks ettevalmistunud. Huvitav oli aga see, et kliendi enda jutu käigus saime juba paljudele küsimustele vastused. 
 
 
-4. nädal (02.03 - 08.03) -
+###4. nädal (02.03 - 08.03)
 
 Tegelesime järjekordselt interaktsioonidisaini ja infosüsteemide koduste ülesannetega. Infosüsteemide tunni jaoks pidime seekord tegema peamised kasutajate lood, funktsionaalsed nõuded, mittefunktsionaalsed nõuded, aksepteerimiskriteeriumid, ja skoobi määratlust. Interaktsioonidisaini tunni praktika jaoks jätkasime stsenaariumite kirjeldamise ja persoonade intervjuude läbiviimisega. Samuti on backendi jaoks esmased ülesanded olemas ja jagatud, millega tegelevad Martin ja Roland. Õnne, Anete ja mina tegelesime disaini prototüüpimisega. Disaini poolest leppisime esmases prototüübis kokku ja näitasime seda ka intervjueeritavatele. Samuti tegime grupiga kõne, et arutada, mis meil siiani valmis on ja millega seoses on tekkinud küsimusi.
 
@@ -41,7 +41,7 @@ Tegemata ei jäänud meil midagi, kuid tuli ette takistavaid aspekte. Alguses ol
 Rõõmustav on see, et oleme oma ülesannetega järjel ja grupitöö sujub, oleme suutnud omavahel ülesanded korralikult ära jagada ja teha. Hea on mõelda, et visioon meie projektist on enam-vähem paigas. Järgmisel nädalal proovime samuti tööülesanded korralikult ära jagada ja võib-olla rohkem ühiselt üksteisega arutada.
 
 
-5. nädal (09.03 - 15.03) - 
+###5. nädal (09.03 - 15.03)
 
 Sellel nädalal oli infosüsteemide koduseks ülesandeks bpmn diagrammide/mudelite koostamine. Martin tegi mudeli mängu alustamisest, Roland mängu lisamisest, Anette mängu jagamisest, Õnne mängu kustutamisest ja mina mängu muutmisest. Interaktsioonisainiks saime 09.03 praktikumi jaoks stsenaariumid ja persoonad valmis ning praktikumi ajal tegelesime uue teemaga: infoarhitektuur ehk kasutajalood ja voodiagrammi tegemine. Suurema osa sellest saime grupiga juba tunni ajal valmis, mõned detailid oli vaja veel hiljem teha. Rühmaga arutasime kasutajalugude osas ning seejärel tegime sellest voodiagrammi. Sain ka oma Intelli J korda ja tööle Martini abiga.
 
@@ -50,7 +50,7 @@ Eelmisel nädalal plaanitu (infosüsteemide ja interaktsioonidisaini kodutöö) 
  
 
 
-6. nädal (16.03 - 22.03) -
+###6. nädal (16.03 - 22.03)
 
 See nädal oli infosüsteemide tunni jaoks vaja teha kasutajalood ja voodiagramm. Need aga olime juba interaktsioonidisaini praktikas valmis teinud, tänu millele saime neid samu ka infosüsteemide tunni jaoks kasutada. Ka kliendiga vestlesime see nädal. Peamiselt vaatasime koos kliendiga esmase prototüübi üle, kus ta jagas meiega oma mõtteid ning samuti rääkisime litsentsidest ja keskkonnast, kus õppemäng lõpuks peaks olema. Prototüübi osas oli kliendil  paar mõtet, mida võiks muuta, kuid üldiselt oli ta rahul meie lahendusega. Saime teada, et saame siiski creative commons litsentsi kasutada ning tema olemasoleval WordPressi veebilehel mängu hostida(?). Samuti tegime mina, Anette ja Õnne omavahel kõne, kus aitasime üksteisel erinevaid programme seadistada ning arutasime veidi ka frontendi arenduse teemal.
 
@@ -58,7 +58,7 @@ See nädal oli infosüsteemide tunni jaoks vaja teha kasutajalood ja voodiagramm
 See nädal said kodused ülesanded lahendatud veelgi lihtsamalt, kuna tundide teemad kattusid. Ka projektiga liikusime edasi ning selles osas väga takistusi ei tekkinud. Samas on üleval väike ärevus arenduse kohta, kuna mina, Anette ja Õnne ei oma erilist varasemat kogemust sellise projekti läbi viimisega. Õnneks aga leidis Anette ühe tasuta kursuse Reacti õppimiseks ja üritan ise ka muu arendusega seonduvat iseseisvalt õppida. Taaskord on abiks see, et meil on väga abivalmid meeskonnaliikmed. Järgmisel nädalal proovime hakata frontendi arendusega tegelema, sellega seoses plaanime meeskonnaga ka mõned täpsustavad vestlused teha.
 
 
-7. nädal (23.03 - 29.03) - 
+###7. nädal (23.03 - 29.03)
 
 Kuna sellel nädalal oli tegemist vahenädalaga, siis infosüsteemides ja interaktsioonidisainis meil ülesandeid ei antud. Seega saime rohkem oma projekti arendusliku poolega tegeleda. Üks asi, mis oli suureks kasuks, oli Reacti tasuta kursuse tegemine. Meie projekti koodi kirjutamiseks otsustasime kasutada Reacti. Kuna tarkvaraarendajatele seda õpetati, olid Martin ja Roland sellega tuttavad. Interaktsioonidisainis seda me pole õppinud, seega otsustasime läbida tasuta Reacti kursuse, mis aitas suuresti projekti ülesehitust paremini mõista ning koodi kirjutada. Kuna Anette oli selle kursusega jõudnud juba piisavalt kaugele, sai ta hakata front-endi arendusega tegelema. Ka Martin ja Roland olid juba front-endis mõndasid asju programmeerinud. 
 
@@ -66,7 +66,7 @@ Kuna sellel nädalal oli tegemist vahenädalaga, siis infosüsteemides ja intera
 Üldiselt sai kõik eelmisel nädalal plaanitu tehtud. Arendusega tegelesime edasi, nagu plaanitud ning õppisime lisaks iseseisvalt. Küll aga oleme pisut ajast maas seoses arendusega, võrreldes sellega, mida me algselt plaanisime. Üks põhjustest on kindlasti enamuse liikmete varasema kogemuse puudumine seoses suurema projektiga. Õnneks aga täiendame üksteist kohtades, kus teised ei oska ning oleme valmis vastavaid teadmisi juurde õppima. Järgmisel nädalal on taas vaja kodutööd valmis saada.
 
 
-8. nädal (30.03 - 05.04) - 
+###8. nädal (30.03 - 05.04)
 
 Infosüsteemides oli sellel nädalal vaja teha arhitektuuristiili valik ja põhjendused ning C4 joonised, mis sisaldas süsteemi konteksti, konteinerit, komponenti ja esmast andmemudelit. Interaktsioonidisainiks oli vaja esitada kasutuslood ja voodiagramm, mille saime juba eelmiste praktika tundide ajal põhiliselt valmis. Sellenädalastes praktikatundides tegelesime testülesannete teemade väljamõtlemisega. Testimise jaoks on ka vaja madala tasemega prototüüpi, kuid kuna meil oli juba enne kõrgetasemeline valmis, siis polnud sellega vaja praegu enam tegeleda. Samuti arutasime paari asja seoses disainiga ning kliendiga selles osas, kus meie projekt aset leidma hakkab. Kokkuleppe jäi selline, et klient annab meile oma zone-le ligipääsu. 
 
