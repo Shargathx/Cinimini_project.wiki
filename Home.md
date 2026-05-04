@@ -74,6 +74,21 @@ Infosüsteemides oli sellel nädalal vaja teha arhitektuuristiili valik ja põhj
 Eelmisel nädalal plaanitu sai kõik tehtud, ilma suuremate takistusteta. Kodutööd saime kenasti õigel ajal valmis ning nendega eriti probleeme ei tekkinud. Infosüsteemide kodutöö osas tekkis andmemudeli ala-ülesandega seoses küll üks küsimus, kuid pärast õppejõult üle küsimist sai sellega korda. Endiselt oleme siiamaani kõik asjad järjepidevalt ära teinud ning koostöö sujub hästi. Järgmisel nädalal on vaja koostada prototüübi testimise ülesanded ning alustada nende testimisega. 
 
 
+### 9. nädal (06.-12.04)
+
+* Interakstsioonidisainis tegime madala detailsusega prototüübi testimisülesanded lõpuni ning testimise tulemuse põhjal kirjutasime analüüsi. Tuli välja häid tähelepanekuid, mida peab disainis muutma oli korduvaid tähelepanekuid erinevate intervjueeritavatega hea oli see, et üldiselt meie disain sobis. 
+* Infosüsteemide kodune ülesanne oli Integratsioonide järgnevusdiagramm, Sisemised APId ja adapterid, Loogika kirjeldus sobivate komponentide     koosseisus, API dokumentatsioon välisele partnerile jagamiseks. Saime ülesanded tehtud, oli vaja ise enne tegemist uurida teemadega kohta juurde, enne kui tegema sai hakata.
+* Arutasime oop eksamiülesannete jagamist. Oli natuke segadust sellega, kuidas ülesandeid jagada ning rohkem ka sellega, et mis keeles ja kuidas seda kirjutame (javas pole oop-d teinud, kas kasutame eksami jaoks reacti ka v mitte).
+* tegime kliendiga zoomi kohtumise seoses zonei kasutamisega. Klient näitas meile oma Zonei kontot, andis juurdepääsu ning rääkisime mõned täpsustused sellega seoses üle
+
+
+### 10. nädal (13.-19.04)
+
+* Infosüsteemides ei olnud kodutööd see nädal, kuna viimati vaatasime üle esitatud töid. See oli hea selles mõttes, et meil oli rohkem aega nii tehtud kui ka tegemata asju üle vaadata ja parandada.
+* Interaktsioonidisainis rääkisime tehtud testimisest ning seejärel täiustasime oma prototüüpi ning tegelesime dokumendi vormistusega. Jagunesime selle jaoks kahte rühma, vahel küsisime gruppidevaheliselt üksteiselt küsimusi. Oli mõndasid arutelusid prototüübiga tegeledes, et kuidas mingit funktsiooni kuvada või kus, kuid loengu lõpuks saime need enam-vähem paika. Ka dokumendi vormistuse saime koos üldiselt paika. Murekoht oli see, et kuna dokumendid on väga pikad ning informatsiooni rikkad, siis oli keeruline neid ilusti jaotada. Kuid ka selle saime korda.
+* See nädal oli rahulikum, vaatasime üle, et kõik vajalikud asjad tehtud oleks.
+
+
 [MARTIN] [ROLAND] [ANETTE] [ÕNNE] [CAROLINA]
 
 
