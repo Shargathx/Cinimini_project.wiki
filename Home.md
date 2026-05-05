@@ -89,6 +89,19 @@ Eelmisel nädalal plaanitu sai kõik tehtud, ilma suuremate takistusteta. Kodut�
 * See nädal oli rahulikum, vaatasime üle, et kõik vajalikud asjad tehtud oleks.
 
 
+### 11. nädal (20.04 - 26.04)
+
+* Alustasime projektiplaani kirjutamisega meie projektile. Vaja oli teha meetodi valik ja põhjendus, GANTT diagramm, etappideks jaotamine, etappide, tegevuste kirjeldused ning dokumendi osade korrastamine. Meetodi valik ja põhjenduse ülesande ning GANTT diagrammi ülesande saime see nädal tehtud. On hea meel, et oleme nende töödega järje peal ja kõik liikmed panustavad võrdselt.
+* Interaktsioonidisainis oli see nädal iseseisvalt slaidide vaatamine. Saime tegeleda HiFi prototüübi valmis saamisega. Vahepeal on hea, kui jäetakse aega iseseisvalt tegutsemiseks, et saaks rahulikult üle vaadata tehtud asjad. 
+* Saime ka seni tehtud infosüsteemide ülesannetele tagasiside. Tulemus oli hästi, kuid siiski on meil mõned kohad, mida vaja parandada. Saame hakata nende ülesannete parandamisega pihta. Oli tore näha, et meie tehtud töö on siiamaani hästi välja tulnud, mis andis ka motivatsiooni edasi tööga tegeleda. On hea, et saime põhjaliku tagasiside, sest nüüd saame vaadata, kuidas neid veelgi paremaks teha. 
+
+
+### 12. nädal (27.04 - 03.05)
+
+* Infosüsteemides lõpetasime eelmisel nädalal alustatud ülesanded. Tegime veel ära etappideks jaotamise ning tegevuste kirjelduse ülesanded. Samuti saime paika dokumendis osade paigutuse ja vormistuse vastavalt õppejõu poolt antud näidisele. Ülesannete lahendamisel oleme hästi saanud paika tööde jaotuse, tänu millele oleme alati kõik ülesanded õigel ajal tehtud saanud ning need ei ole kuhjunud.
+* Interaktsioonidisaini praktikas rääkisime HiFi prototüübi testimisest. Praktika jooksul saime peaaegu valmis küsimustiku, mida kasutame testimise jaoks. Natuke tekkis segadust küsimustiku koostamisel küsimuste sõnastusega, kuid saime sellele vastuse. Saame nüüd hakata järgmise nädala jooksul HiFi prototüüpi testima. Meeskonnatöö sujus hästi ning erilisi probleeme ei tekkinud.
+* Hakkasime ka valmistuma Infosüsteemide ning tarkvaraarenduse esitluse jaoks. Natuke oli meil raskusi sellega, et palju ülesandeid oli vaja parandada ning väikseid detaile lisada. Proovisime palju üksteisele ülesandeid ära jaotada, kuigi see toimus ka loomulikult, sest kõigil oli pidevalt tegevust. Aitasime ka üksteist, kui tekkis probleeme.
+
 [MARTIN] [ROLAND] [ANETTE] [ÕNNE] [CAROLINA]
 
 
