@@ -128,6 +128,8 @@ NB! Personaalsete postituste sisuks ei ole meeskonna üldine tegevus ("Me tegime
 #### 08.06
 [MARTIN]
 [ROLAND]
+
+
 [ANETTE]
 
 * Otsustasime tiimiga, kes millega tegeleb ja mis on meie töö ajakava. CSS-i valmis tegemine ja pildi, video ja heli mängu funktsionaalsus on prioriteetsed.
