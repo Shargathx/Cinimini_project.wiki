@@ -104,6 +104,19 @@ Eelmisel nädalal plaanitu sai kõik tehtud, ilma suuremate takistusteta. Kodut�
 
 [MARTIN] [ROLAND] [ANETTE] [ÕNNE] [CAROLINA]
 
+Iga päeva lõpus kirjutab igaüks enda kohta päevikusse päeva peamise sündmuse, avastuse, kogemuse, nurjumise, ... koos analüüsiga, mida ta sellest õppis (vt eespool Kolbi mudelit).
+
+See võib hõlmata:
+
+arendust (tehnilised oskused, ...);
+meeskonnas toimetamist (koostöö, arutelud, otsused, ...);
+rolle (enda rolliga toimetulek, rollis püsimine, ...);
+kliendisuhtlust;
+enda tööharjumusi ja nende muutumist;
+...
+Igapäevane päeviku sissekanne ei või sisaldada vaid tõdemusi stiilis: "Täna ma kirjutasin 6 tundi JavaScripti koodi." või "Täna ma otsisin terve päeva, kuidas omavahel ühendada seda ja teist asja." Loodan, et õppimine ei piirdu vaid mingi uue keelelause või funktsiooni teadasaamisega, vaid sisaldab ka sotsiaalset aspekti, meeskonnatööd jms.
+
+NB! Personaalsete postituste sisuks ei ole meeskonna üldine tegevus ("Me tegime ..."). 
 
 ## ARENDUS# 
 ### 1. nädal - 
