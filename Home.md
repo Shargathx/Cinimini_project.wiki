@@ -128,7 +128,10 @@ NB! Personaalsete postituste sisuks ei ole meeskonna üldine tegevus ("Me tegime
 #### 08.06
 [MARTIN]
 [ROLAND]
-
+*Päev 1:
+* Palju midagi ei toimunud, jagasime ülesandeid ning aitasin tiimikaaslasi tehniliste probleemidega. 
+*Päev 2:
+* Aitasin tehniliste probleemidega, ning arendasin mÄngule süsteemi mis näitab korrektseid funktsioone mängu puhul, ning arendasin heli mängule tagurpidi * mängimise võimaluse ning reverbi lisamise
 
 [ANETTE]
 
