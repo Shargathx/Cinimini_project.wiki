@@ -129,7 +129,23 @@ NB! Personaalsete postituste sisuks ei ole meeskonna üldine tegevus ("Me tegime
 [MARTIN]
 [ROLAND]
 [ANETTE]
+
+* Otsustasime tiimiga, kes millega tegeleb ja mis on meie töö ajakava. CSS-i valmis tegemine ja pildi, video ja heli mängu funktsionaalsus on prioriteetsed.
+* - Lisasin addGame HTML osasse  id ja tegin valmis css skeleti, mida saab muutma hakata. 
+* Tegin viimased puhastused headeri ja footeri disainis, et saaks stiili osa ära pushida.  
+* Õhtu poole kodus tegelesime Õnnega tehniliste probleemide lahendamisega Intellij-s ja VS Code-is. Tõmbasime alla [Node.js](http://node.js/)-i ja lahendasime kasutajaõiguste konflikte ning andmebaasi failide jooksutamisel kustusid ära tabelid.
+
+Praktika ajal istusin kahe grupi vahel ja vaatasin, kuidas nad proovisid backendiga seotud probleeme Carolinal ja Õnne lahendada. Kui tekkis mõni mõte rääkisin kaasa. Pidin varem lahkuma ning õhtul olin väsinud aga pakkusin Õnnele, et annan talle ülevaate, kuidas frontendis navigeerida ning leppisime kokku, et tema hakkab peale tehniliste probleemida lahendamist tegelema addGame lehe kujundamisega. Otsustasin, et homme tegelen päises olevate infonuppudega, mis avavad popupi pika tekstiga. Samuti arutasin grupijuhiga, et kuna tekstid on pikad ja meil on kolm erinevat info nuppu, oleks koodi vaatamise osas parem, panna need tekstid txt failidesse ja pullida string javascriptis välja.Otsustasime tiimiga, kes millega tegeleb ja mis on meie töö ajakava. CSS-i valmis tegemine ja pildi, video ja heli mängu funktsionaalsus on prioriteetsed.
+ -  Lisasin addGame HTML osasse  id ja tegin valmis css skeleti, mida saab muutma hakata. 
+Tegin viimased puhastused headeri ja footeri disainis, et saaks stiili osa ära pushida.  
+Õhtu poole kodus tegelesime Õnnega tehniliste probleemide lahendamisega Intellij-s ja VS Code-is. Tõmbasime alla [Node.js](http://node.js/)-i ja lahendasime kasutajaõiguste konflikte ning andmebaasi failide jooksutamisel kustusid ära tabelid.
+
+Praktika ajal istusin kahe grupi vahel ja vaatasin, kuidas nad proovisid backendiga seotud probleeme Carolinal ja Õnne lahendada. Kui tekkis mõni mõte rääkisin kaasa. Pidin varem lahkuma ning õhtul olin väsinud aga pakkusin Õnnele, et annan talle ülevaate, kuidas frontendis navigeerida ning leppisime kokku, et tema hakkab peale tehniliste probleemida lahendamist tegelema addGame lehe kujundamisega. Otsustasin, et homme tegelen päises olevate infonuppudega, mis avavad popupi pika tekstiga. Samuti arutasin grupijuhiga, et kuna tekstid on pikad ja meil on kolm erinevat info nuppu, oleks koodi vaatamise osas parem, panna need tekstid txt failidesse ja pullida string javascriptis välja.
+
+
 [ÕNNE]
+
+Klassidesse saabudes tuli välja, et mul ei töötand koos Martiniga anna tööle maveni (info teises kontos) Probleem seisnes minu arvuti kasutajakonto, mis sisaldab Õ tähte. Otsustasin uue konto loomise asemel tegutseda peakasutajas ning installisime kõik vajalikud programmid ja kaustad uuesti. koolist lahkudes arvasime, et probleem on lahendatud ning Anettega oli kokku lepitud veebikõne, kus ta mulle VCcode keskonda tutvustab. Videokõne ajal selgus, et ma ei saa main branchilt midgi fetchida. Südaöö sainme teada põhjuse: kaust kuulub Õnne kasutajakontole, aga ma püüan seda muuta Peakasutaja konto all. tegin poweshellis (exeption käsklus) ja sain pärast seda fetchida. Fetchimise käigus tekkis uus probleem, andmebaasi tabelid kadusid ära. Hilise kellaaja tõttu otsustasime sellega järgmine päev tegeleda ning Martinilt abi küsida.
 
 
 [CAROLINA]
