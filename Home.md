@@ -124,6 +124,8 @@ NB! Personaalsete postituste sisuks ei ole meeskonna üldine tegevus ("Me tegime
 
 
 ### 1. nädal - 
+
+#### 08.06
 [MARTIN]
 [ROLAND]
 [ANETTE]
