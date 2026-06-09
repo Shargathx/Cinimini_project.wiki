@@ -163,7 +163,7 @@ Kokkuvõttes oli päevas nii häid kui ka halbu aspekte. Tekitas muret see, et p
 
 **Tööharjumused:** Kõik töötavad kaasa ning küsivad kohe, kui probleeme tekib. Jõudsime kõik õigeaegselt kohale ja ei teinud üleliigseid pause. Proovisime ka teistega arvestada vaikselt olles ja mitte süües.
 
-**Homme paremini:** Otseselt ei oska veel nõuda, et midagi paremini teha. Võib-olla saaksime edaspidi üritada tempokamalt arendamisega tegeleda.
+**Homme paremini:** Otseselt ei oska veel nõuda, et midagi paremini teha. Võib-olla saaksime edaspidi üritada tempokamalt arendamisega tegeleda. Samuti oskame edaspidi probleemidega paremini tegeleda, kuna meil on nüüd rohkem kogemust.
 
 
 ### 2. nädal - 
