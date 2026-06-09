@@ -106,6 +106,10 @@ Eelmisel nädalal plaanitu sai kõik tehtud, ilma suuremate takistusteta. Kodut�
 
 Iga päeva lõpus kirjutab igaüks enda kohta päevikusse päeva peamise sündmuse, avastuse, kogemuse, nurjumise, ... koos analüüsiga, mida ta sellest õppis (vt eespool Kolbi mudelit).
 
+
+## ARENDUS# 
+Iga päeva lõpus kirjutab igaüks enda kohta päevikusse päeva peamise sündmuse, avastuse, kogemuse, nurjumise, ... koos analüüsiga, mida ta sellest õppis (vt eespool Kolbi mudelit).
+
 See võib hõlmata:
 
 arendust (tehnilised oskused, ...);
@@ -118,7 +122,7 @@ Igapäevane päeviku sissekanne ei või sisaldada vaid tõdemusi stiilis: "Täna
 
 NB! Personaalsete postituste sisuks ei ole meeskonna üldine tegevus ("Me tegime ..."). 
 
-## ARENDUS# 
+
 ### 1. nädal - 
 [MARTIN]
 [ROLAND]
