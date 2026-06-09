@@ -130,7 +130,41 @@ NB! Personaalsete postituste sisuks ei ole meeskonna üldine tegevus ("Me tegime
 [ROLAND]
 [ANETTE]
 [ÕNNE]
+
+
 [CAROLINA]
+
+* koos Rolandiga ja Martiniga probleemi lahendamine frontendis olevate failide vahel.
+* CategoryGames css- i tegemine. Mõned muudatused CategoryGames.tsx failis, kus lisasin html elementidele klassinimed. Css-s lisasin Category.css põhjal vajalikud muudatused.
+
+Kõigepealt arutasin Rolandi ja Martiniga minu arvutis veebilehe vaates olevat probleemi, kus backendi andmed ei tulnud frontendi läbi. See oli üsna pikk protsess, kus proovisime palju asju läbi, kuid lõpuks saime selle korda. See oligi minu jaoks päevas suurem ebaõnnestumine just aja kao tõttu. Lõpuks ei saanudki me täpselt aru, kus viga oli, kuna jõudsime sama koodini välja, kust alustasime. Kuigi see võttis aega ja sellel ajal oleks saanud muid asju teha, siis sain läbi vigade asjadest paremini aru. 
+
+CategoryGame css-i tegemine läks üldiselt ilusti. Natuke oli alguses vaja tutvuda tsx failis oleva koodiga, enne kui tegema sai hakata. Kui tekkis probleeme, siis küsisin rühmakaaslastelt ja arutasin nendega. Kuigi ma täiesti valmis ei jõudnud selle lehe stiili tegemisega, sain koodiga tuttavaks ning homme on mul kindlasti juba lihtsam.
+
+Kokkuvõttes oli päevas nii häid kui ka halbu aspekte. Tekitas muret see, et palju aega läks probleemide lahendamisele seoses programmide ja koodiga, kuid samas tekitas nende edukas lahendamine julgema tunde. Ka Css-i tegemisel tunnen ennast nüüd kindlalt. Järgnevatel päevadel võiksin kodus natuke lisatööd teha, mitte koodi kirjutades, vaid just lisainfot uurides. Seda sellepärast, et siis saan ma arendusest puhkust, kuid tunneks ennast kindlamalt, kui tuleb edaspidi takistusi ette.
+
+
+[TIIM]
+
+* Scrum plaani tegemine
+* ülesannete jagamine
+* üksteise koodi ja programmidega seoses olevate probleemide lahendamine
+* ajakava paika panemine
+
+**Tänaseks planeeritud:** Probleemide lahendamine mõne liikme arvutis, järjest vastavalt nädala plaanile ülesannete jaotamine. Homme jätkame sealt, kust täna pooleli jäime.
+
+**Saime tehtud:** Saime ühel liikmel peaaegu kõik toimima ning ta sai arendamisega tegelema hakata. Teisel liikmel saime osa probleemist lahendatud. Kuna probleeme oli lahendada palju, ei jõudnud osad liikmed arendusega tegeleda. Takistuseks olidki probleemid erinevate programmidega ja süsteemide ühendamisega, mis võtsid palju aega, et parandada. Õnneks saime koos meeskonnaga arutades nendega hakkama. Positiivselt küljelt see kindlasti arendab meie koostööd meeskonnana. 
+
+**Arutlused, otsused:** Tähtis arutlus oli see, et panime paika, mis asjad peaksid meil see nädal kindlasti tehtud saama. Samuti jagasime need ülesanded omakorda tähtsuse järjekorda ning määrasime ära, kes mida teeb. Arutasime ka järgnevate päevade ajakava üle.
+
+**Märkimistvääriv sündmus:** Saime Ühel liikmel pärast mitmetunnist katsetamist kõik asjad tööle.
+
+**Rollid:** Rollides oleme siiamaani enam-vähem püsinud, kuigi need natuke segunevad üksteise vahel, kuna aitame üksteist ka väljaspool enda valdkonna ülesandeid. 
+
+**Tööharjumused:** Kõik töötavad kaasa ning küsivad kohe, kui probleeme tekib. Jõudsime kõik õigeaegselt kohale ja ei teinud üleliigseid pause. Proovisime ka teistega arvestada vaikselt olles ja mitte süües.
+
+**Homme paremini:** Otseselt ei oska veel nõuda, et midagi paremini teha. Võib-olla saaksime edaspidi üritada tempokamalt arendamisega tegeleda.
+
 
 ### 2. nädal - 
 [MARTIN]
