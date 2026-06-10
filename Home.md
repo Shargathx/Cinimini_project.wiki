@@ -250,6 +250,25 @@ Kokkuvõttes tunnen, et oli jällegi produktiivsem päev kui eelnevad päevad. S
 
 **Homme paremini:** Otseselt ei oska veel nõuda, et midagi paremini teha. Võib-olla saaksime edaspidi üritada tempokamalt arendamisega tegeleda. Samuti oskame edaspidi probleemidega paremini tegeleda, kuna meil on nüüd rohkem kogemust.
 
+09.06
+
+* Tegelesime plaani kohaselt igaüks oma ülesannetega
+* Probleemide lahendamine
+* Omavaheline arutlus vaadete, funktsionaalsuste osas
+
+**Tänaseks planeeritud:** Jätkata sealt, kust eile pooleli jäime. Saime ajagraafiku kohaselt tegutsema hakata ning igaüks oma ülesannetega tegelema hakata. Homme jätkub samuti nii, et kõigepealt küsime esialgsed küsimused üksteiselt, kui on, ning seejärel alustame oma ülesannetega vastavalt nädala plaanile. Kui enda ülesanded saavad otsa, siis küsime tiimi juhi Martini käest, mis edasi saaks teha.
+
+**Saime tehtud:** Saime kõigil liikmetel asjad toimima nii palju, et kõik saaksid arendusega tegeleda. Samuti saime rohkem arendusega igaüks tegeleda. Ka täna läks suhteliselt suur osa probleemide lahendamisele, et üldse edasi saaks liikuda, kuid võrreldavalt vähem kui eile, mis oli positiivne. Rühmas arutasime jooksvalt ka mõne idee või muutuse osas.
+
+**Arutlused, otsused:** Täna väga suuri arutlusi ei tekkinud, vaid pigem tuli ette jooksvalt mõndasid küsimusi, mida terve tiimiga või väiksemates gruppides arutada. Suhtlus sujus hästi ning konflikte ei tekkinud.
+
+**Märkimistvääriv sündmus:** Saime kõigil liikmetel programmid ja koodi töötama nii palju, et kõigil oli võimalus arendusega tegeleda. See oli väga positiivne, kuna siiamaani on probleemide lahendusele palju rohkem aega läinud, kui päris arendusele. Positiivselt küljelt vaadates vähemalt probleemsituatsioonid toovad meid rohkem tiimina kokku, kuna peame suutma üksteisele asju seletada. 
+
+**Tööharjumused:** Peame oma ajagraafikust ilusti kinni ning teeme kõik järjepidevalt tööd, seega sellega probleeme pole tekkinud.
+
+**Homme paremini:** Jällegi saame aina paremaks efektiivselt ja kiirelt töötades ning ilmselt homme on see veelgi parem. Samuti hakkame kõik vaikselt tähtsamate asjadega programmides harjuma, mis aitab iseseisvale töötamisele kaasa.
+
+
 
 ### 2. nädal - 
 [MARTIN]
