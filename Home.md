@@ -125,7 +125,7 @@ NB! Personaalsete postituste sisuks ei ole meeskonna üldine tegevus ("Me tegime
 
 ### 1. nädal - 
 
-####[MARTIN]
+#### [MARTIN]
 Päev 1: Tegelesin peamiselt meeskonnaliikme arvuti kallal, et projekt tööle saada. Tõrge oli piisavalt keeruline, et selleks kulus ca 3h, põhjalikuks arenduseks peale seda enam aega põhimõtteliselt polnud. Töötasin ka hiljem backendi kallal ja uuendasin andmebaasi, et projekt vastaks kliendi ootustele. 
 Päev 2: Pisut aega kulus jälle probleemide lahendamisele, kuid peamine fookus oli täna pildimänguga seotud funktsionaalsuse arendamisel. Samuti uurisin lisainfot, et kuidas me oma programmi saaksime zone-is hostida. Ühel meeskonnaliikmel tekkis tõrge, kus andmebaas ei käitunud nii, nagu vaja. Hakkasime samm-sammult asju üle vaatama ning lõpuks hakkas kõik justkui iseenesest tööle (keegi ei tea, miks või kuidas). Lisaks tuli päeva jooksul lahendada päris palju merge conflicte. Kokkuvõttes jagunes päev umbes pooleks: 50% arendust ja 50% troubleshooting'ut.
 Päev 3:
@@ -141,7 +141,7 @@ Päev 12:
 Päev 13:
 Päev 14:
 
-####[ROLAND]
+#### [ROLAND]
 
 Päev 1:
 Palju midagi ei toimunud, jagasime ülesandeid ning aitasin tiimikaaslasi tehniliste probleemidega. 
@@ -149,7 +149,7 @@ Palju midagi ei toimunud, jagasime ülesandeid ning aitasin tiimikaaslasi tehnil
 Päev 2:
 Aitasin tehniliste probleemidega, ning arendasin mÄngule süsteemi mis näitab korrektseid funktsioone mängu puhul, ning arendasin heli mängule tagurpidi mängimise võimaluse ning reverbi lisamise
 
-####[ANETTE]
+#### [ANETTE]
 
 08.06
 * Otsustasime tiimiga, kes millega tegeleb ja mis on meie töö ajakava. CSS-i valmis tegemine ja pildi, video ja heli mängu funktsionaalsus on prioriteetsed.
@@ -169,7 +169,7 @@ Ikoone oleme otsustanud võtta Figma prototüübist, laadides need alla svg fail
 Päeva lõpuks tunnen väsimust. Kui jõuan hakkan homme tegelema pildi mängus slaideritega või üldiselt vaate kujundusega.
 
 
-####[ÕNNE]
+#### [ÕNNE]
 
 08.06: Klassidesse saabudes selgus, et minu arvutis Maven ei töötanud. Proovisin seda probleemi koos Martiniga lahendada kogu klassis oldud aja. Viimase tunni jooksul selgus, et probleem asetses minu arvuti kasutajakonto nimes, mis sisaldab Õ tähte. Läksin teise kasutajasse, kuhu me laadisime uuesti alla IntelliJ IDEA, PGadminan'ni ja VS code'i ning logisin uuesti kõikjale sisse. Tundsime end võidukalt kui sellest piisas et Maven tööle saada. Leppisin Anettega kokku aja veebikõnejaoks, kus ta mulle tutvustab frontendis navigeerimist.
 Hiljem kõnes selgus uus probleem: VS code ei lase mul main branch'ist faile fetch'ida. Seda lahendamiseks tõmbasin tema abil alla [Node.js](http://node.js/)-i, esialgu sellest kasu ei olnud, aga pärast seda nägime terminalis, et projekti kaust kuulub ikka "Õnne" kasutajakontole samas kui mina püüan seda muuta teises kontos. Andes ka teisele kontole muutmisõiguse, sain edaspidi oma faile fetch'ida ja update'ida. Edasi tutvustas ta mulle IntelliJ's vakjalikke toiminguid, ning mul kadusid andmebaasi tabelid ära. Otsustasime tänseks lõpetada ja Martinilt homme abi paluda.
@@ -177,7 +177,7 @@ Hiljem kõnes selgus uus probleem: VS code ei lase mul main branch'ist faile fet
 09.06: Hommikul küsisin Martinilt abi seoses andmebaasi tabelite kadumisega. Sellele probleemile lahendust me esialgu ei leidnud ning ma hakkasin addGame.css failiga tegelema, sest tegu on vaatega, mille visuaalne osapool ei sõltu andmebaasist. Päeva jooksul küsisime ka nõu õppejõudult ning saime andmebaasi tabelid kätte. Frontend neid endiselt ei näidanud, aga vähemalt olid tabelid nüüd olemas.  Samuti tekkis mul mere conflict, sest peale addGame.css faili tegin ka pisiparandusi addGame.tsx failis. See sai Martini ja Anette abil korda tehtud, ning ma pidin lõpuks oma muudatused kooskõlastama uusima faliga Pärast seda näidati mulle kudas salvestada ja pull request'i ning uut branch'i teha. Õhtul selgus ka probleem, miks mul Frontendis ei näidatud andmebaasis sisalduvaid andmeid. Õpejõu abiga tuli välja et mul puudus .env.development fail, mistõttu minu arvuti ei kajastanud frontendis andmebaasi andmeid. Nüüd kõik toimib ja olen edasiseks tööks positiivselt mõtestatud. 
 
 
-####[CAROLINA]
+#### [CAROLINA]
 
 08.06
 * koos Rolandiga ja Martiniga probleemi lahendamine frontendis olevate failide vahel.
@@ -190,7 +190,7 @@ CategoryGame css-i tegemine läks üldiselt ilusti. Natuke oli alguses vaja tutv
 Kokkuvõttes oli päevas nii häid kui ka halbu aspekte. Tekitas muret see, et palju aega läks probleemide lahendamisele seoses programmide ja koodiga, kuid samas tekitas nende edukas lahendamine julgema tunde. Ka Css-i tegemisel tunnen ennast nüüd kindlalt. Järgnevatel päevadel võiksin kodus natuke lisatööd teha, mitte koodi kirjutades, vaid just lisainfot uurides. Seda sellepärast, et siis saan ma arendusest puhkust, kuid tunneks ennast kindlamalt, kui tuleb edaspidi takistusi ette.
 
 
-####[TIIM]
+#### [TIIM]
 
 08.06
 * Scrum plaani tegemine
