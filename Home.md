@@ -215,6 +215,17 @@ Pärast seda märkas Martin, et mul oli VS Code-is ja GitHub Desktopi vahel erin
 
 Kokkuvõttes oli täna produktiivsem päev kui eile, sest minu programmidega seotud probleemid saime enamasti eile lahendatud, tänu millele oli mul rohkem aega arendamisega tegeleda. Sain ka üle hirmust projekti maini midagi pushida, kuna varasemalt oli mul tunne, et võib juhtuda, et rikun midagi ära. Nüüd aga, kuna sain oma koodi ilusti üles laetud ilma suuremate takistusteta, on mul julgem edaspidi seda teha.
 
+10.06
+
+* Mängu vaatele gridi tegemine
+* Mängu vaate slaideritele stiili tegemine
+
+Kõigepealt alustasin mängu vaatele gridi tegemisega. Alustasin kõigepealt gridi joonise tegemisega, et näha, kuidas see välja peaks nägema hakkama. Seejärel otsisin välja vajalikud materjalid, et mul oleks mille järgi teha, kuna päris meeles see veel ei olnud. Üldiselt sujus kõik hästi, natuke oli raskusi gridis olevate vahede õigesti paigutamisega, kuna ma polnud kindel milliseid ühikuid kasutada ja millistest kohtades “auto” vahesid kasutada. Samuti tekkis probleem ka kahe pealkirjaga, mida ma korda veel ei saanud. Üldiselt läks sellega kõik hästi, mis oli rõõmustav.
+
+Pärast pausi tegelesin mängu vaatega edasi, kuid nüüd üldise stiili osas. Täna jõudsin alustada slaiderite stiili tegemisega. See oli natuke aeganõudev, kuna ma pole varem slaidereid sellisel kujul kujundanud, kuid pärast natuse uurimist sain aru, milline loogika seal on. Tekkis natuke probleeme sellega, et kasutasin mõõtühikuid vw ja vh segamin, mis tekitas brauseri suuruse muutmisel probleeme. Seda ei olnud õnneks väga raske parandada, tänu millele sain slaiderid enam-vähem prototüübile vastavaks.
+
+Kokkuvõttes tunnen, et oli jällegi produktiivsem päev kui eelnevad päevad. Suuremaid probleeme seekord ei tekkinud, mis oli väga rõõmustav. Sain enamjaolt keskenduda arendusele, millega tundsin täna ennast veelgi kindlamalt, kuna nüüd on mul juba natuke kogemust. Ka probleemide lahendamine on andnud kindlust juurde, sest asjad on paremini selle tõttu meelde jäänud.
+
 
 #### [TIIM]
 
