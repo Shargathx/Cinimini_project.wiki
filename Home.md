@@ -224,7 +224,8 @@ Kõigepealt alustasin mängu vaatele gridi tegemisega. Alustasin kõigepealt gri
 
 Pärast pausi tegelesin mängu vaatega edasi, kuid nüüd üldise stiili osas. Täna jõudsin alustada slaiderite stiili tegemisega. See oli natuke aeganõudev, kuna ma pole varem slaidereid sellisel kujul kujundanud, kuid pärast natuse uurimist sain aru, milline loogika seal on. Tekkis natuke probleeme sellega, et kasutasin mõõtühikuid vw ja vh segamin, mis tekitas brauseri suuruse muutmisel probleeme. Seda ei olnud õnneks väga raske parandada, tänu millele sain slaiderid enam-vähem prototüübile vastavaks.
 
-Kokkuvõttes tunnen, et oli jällegi produktiivsem päev kui eelnevad päevad. Suuremaid probleeme seekord ei tekkinud, mis oli väga rõõmustav. Sain enamjaolt keskenduda arendusele, millega tundsin täna ennast veelgi kindlamalt, kuna nüüd on mul juba natuke kogemust. Ka probleemide lahendamine on andnud kindlust juurde, sest asjad on paremini selle tõttu meelde jäänud.
+Kokkuvõttes tunnen, et oli jällegi produktiivsem päev kui eelnevad päevad. Suuremaid probleeme seekord ei tekkinud, mis oli väga rõõmustav. Sain enamjaolt keskenduda arendusele, millega tundsin täna ennast veelgi kindlamalt, kuna nüüd on mul juba natuke kogemust. Ka probleemide lahendamine on andnud kindlust juurde, sest asjad on paremini selle tõttu meelde jäänud. Seekord sain ka ise teistele mõnede küsimustega abiks olla, mis oli tore.
+
 
 
 #### [TIIM]
