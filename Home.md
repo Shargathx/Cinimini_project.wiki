@@ -131,16 +131,27 @@ Päev 1: Tegelesin peamiselt meeskonnaliikme arvuti kallal, et projekt tööle s
 Päev 2: Pisut aega kulus jälle probleemide lahendamisele, kuid peamine fookus oli täna pildimänguga seotud funktsionaalsuse arendamisel. Samuti uurisin lisainfot, et kuidas me oma programmi saaksime zone-is hostida. Ühel meeskonnaliikmel tekkis tõrge, kus andmebaas ei käitunud nii, nagu vaja. Hakkasime samm-sammult asju üle vaatama ning lõpuks hakkas kõik justkui iseenesest tööle (keegi ei tea, miks või kuidas). Lisaks tuli päeva jooksul lahendada päris palju merge conflicte. Kokkuvõttes jagunes päev umbes pooleks: 50% arendust ja 50% troubleshooting'ut.
 
 Päev 3:
+
 Päev 4:
+
 Päev 5:
+
 Päev 6:
+
 Päev 7:
+
 Päev 8:
+
 Päev 9:
+
 Päev 10:
+
 Päev 11:
+
 Päev 12:
+
 Päev 13:
+
 Päev 14:
 
 #### [ROLAND]
