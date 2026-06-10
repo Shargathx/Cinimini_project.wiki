@@ -202,6 +202,19 @@ CategoryGame css-i tegemine läks üldiselt ilusti. Natuke oli alguses vaja tutv
 
 Kokkuvõttes oli päevas nii häid kui ka halbu aspekte. Tekitas muret see, et palju aega läks probleemide lahendamisele seoses programmide ja koodiga, kuid samas tekitas nende edukas lahendamine julgema tunde. Ka Css-i tegemisel tunnen ennast nüüd kindlalt. Järgnevatel päevadel võiksin kodus natuke lisatööd teha, mitte koodi kirjutades, vaid just lisainfot uurides. Seda sellepärast, et siis saan ma arendusest puhkust, kuid tunneks ennast kindlamalt, kui tuleb edaspidi takistusi ette.
 
+09.08
+* Lõpetasin CategoryGame-le css-i tegemise. See hõlmas tsx failis funktsiooni sisu muutmist ning css-i koodi kirjutamist.
+* Arutasin Martiniga, kuidas mängu vaatele grid teha ning valmistusin selle tegemiseks.
+* Martin aitas mul VS Codeis ja GitHubis projekti uuesti ühendada
+
+Täna tundsin ennast projekti koodi kirjutamisel palju enesekindlamalt. Kuna eile alustasin juba CategoryGame-i css-i tegemist, siis sain sellega täna tempokamalt tegeleda ja eriti takistusi ei esinenud. Küsisin ka teistelt nõu mõne stiili puudutava küsimuse osas. Sellega tegelesin paar tundi.
+
+Seejärel arutasin Martiniga mängu vaate gridi osas. Olime küll sellest varem rääkinud, kuid see jäi mulle veidi segaseks, mistõttu otsustasin, et peaksin selle kohta uuesti küsima. Seejärel tegin endale uue branchi, kus tegema hakata ning otsisin natuke materjale, et oma teadmisi gridi osas värskendada.
+
+Pärast seda märkas Martin, et mul oli VS Code-is ja GitHub Desktopi vahel erinevused, mille ta aitas mul korda saada. Selle peale kulus ka natuke aega, mistõttu arendusega tegelemiseks pärast seda aega ei jäänud. Korra tuli mulle pärast selle probleemi korda saamist ka eelmise päeva probleem uuesti, et backendist ei tulnud andmed frontendi, kuid pärast Anettega koos vea otsimist leidsime, et oli meelest läinud ühes failis muudatused teha. Jällegi oli natuke halb tunne, et vigade parandamisele aega kulus, kuid seekord läks nende lahendamisele vähem aega, mis näitab, et oleme selles osas juba arenenud.
+
+Kokkuvõttes oli täna produktiivsem päev kui eile, sest minu programmidega seotud probleemid saime enamasti eile lahendatud, tänu millele oli mul rohkem aega arendamisega tegeleda. Sain ka üle hirmust projekti maini midagi pushida, kuna varasemalt oli mul tunne, et võib juhtuda, et rikun midagi ära. Nüüd aga, kuna sain oma koodi ilusti üles laetud ilma suuremate takistusteta, on mul julgem edaspidi seda teha.
+
 
 #### [TIIM]
 
