@@ -126,7 +126,7 @@ NB! Personaalsete postituste sisuks ei ole meeskonna üldine tegevus ("Me tegime
 ### 1. nädal - 
 
 #### [MARTIN]
-Päev 1: Tegelesin peamiselt meeskonnaliikme arvuti kallal, et projekt tööle saada. Tõrge oli piisavalt keeruline, et selleks kulus ca 3h, põhjalikuks arenduseks peale seda enam aega põhimõtteliselt polnud. Töötasin ka hiljem backendi kallal ja uuendasin andmebaasi, et projekt vastaks kliendi ootustele. 
+Päev 1: Tegelesin peamiselt meeskonnaliikme arvuti kallal, et projekt tööle saada. Tõrge oli piisavalt keeruline, et selleks kulus ca 3h, põhjalikuks arenduseks peale seda enam aega põhimõtteliselt polnud. Töötasin ka hiljem backendi kallal ja uuendasin andmebaasi, et projekt vastaks kliendi ootustele.
 Päev 2: Pisut aega kulus jälle probleemide lahendamisele, kuid peamine fookus oli täna pildimänguga seotud funktsionaalsuse arendamisel. Samuti uurisin lisainfot, et kuidas me oma programmi saaksime zone-is hostida. Ühel meeskonnaliikmel tekkis tõrge, kus andmebaas ei käitunud nii, nagu vaja. Hakkasime samm-sammult asju üle vaatama ning lõpuks hakkas kõik justkui iseenesest tööle (keegi ei tea, miks või kuidas). Lisaks tuli päeva jooksul lahendada päris palju merge conflicte. Kokkuvõttes jagunes päev umbes pooleks: 50% arendust ja 50% troubleshooting'ut.
 Päev 3:
 Päev 4:
