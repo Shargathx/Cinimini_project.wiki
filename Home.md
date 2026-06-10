@@ -126,13 +126,13 @@ NB! Personaalsete postituste sisuks ei ole meeskonna üldine tegevus ("Me tegime
 ### 1. nädal - 
 
 #### [MARTIN]
-Päev 1: Tegelesin peamiselt meeskonnaliikme arvuti kallal, et projekt tööle saada. Tõrge oli piisavalt keeruline, et selleks kulus ca 3h, põhjalikuks arenduseks peale seda enam aega põhimõtteliselt polnud. Töötasin ka hiljem backendi kallal ja uuendasin andmebaasi, et projekt vastaks kliendi ootustele.
+Päev 1 (08.06): Tegelesin peamiselt meeskonnaliikme arvuti kallal, et projekt tööle saada. Tõrge oli piisavalt keeruline, et selleks kulus ca 3h, põhjalikuks arenduseks peale seda enam aega põhimõtteliselt polnud. Töötasin ka hiljem backendi kallal ja uuendasin andmebaasi, et projekt vastaks kliendi ootustele.
 
-Päev 2: Pisut aega kulus jälle probleemide lahendamisele, kuid peamine fookus oli täna pildimänguga seotud funktsionaalsuse arendamisel. Samuti uurisin lisainfot, et kuidas me oma programmi saaksime zone-is hostida. Ühel meeskonnaliikmel tekkis tõrge, kus andmebaas ei käitunud nii, nagu vaja. Hakkasime samm-sammult asju üle vaatama ning lõpuks hakkas kõik justkui iseenesest tööle (keegi ei tea, miks või kuidas). Lisaks tuli päeva jooksul lahendada päris palju merge conflicte. Kokkuvõttes jagunes päev umbes pooleks: 50% arendust ja 50% troubleshooting'ut.
+Päev 2 (09.06): Pisut aega kulus jälle probleemide lahendamisele, kuid peamine fookus oli täna pildimänguga seotud funktsionaalsuse arendamisel. Samuti uurisin lisainfot, et kuidas me oma programmi saaksime zone-is hostida. Ühel meeskonnaliikmel tekkis tõrge, kus andmebaas ei käitunud nii, nagu vaja. Hakkasime samm-sammult asju üle vaatama ning lõpuks hakkas kõik justkui iseenesest tööle (keegi ei tea, miks või kuidas). Lisaks tuli päeva jooksul lahendada päris palju merge conflicte. Kokkuvõttes jagunes päev umbes pooleks: 50% arendust ja 50% troubleshooting'ut.
 
-Päev 3:
+Päev 3 (10.06): Täna jagunes aeg järgmiste tegevuste vahel: varasema töö kontrollimine ja bugide parandamine, parandamise juhtimine, merge-ide kontrollimine ja heakskiitmine ning osaline pildimängu _fullscreen_ funktsiooni arendus. Meeskonnakaaslased saavad paremini aru, kuidas GitHub ja _branchid_ omavahel töötavad ja konflikte on vähem, kuid mõningad siiski (osaliselt vältimatud vist?). Päev oli edukas, kuna pildimängu funktsionaalsus on 95% valmis, kaasaarvatud disain. Tehniliselt on siiani tulnud ette palju uusi lähenemisi ja koodijuppe, palju olen/oleme pidanud toetuma ka AI-le.
 
-Päev 4:
+Päev 4 (11.06):
 
 Päev 5:
 
