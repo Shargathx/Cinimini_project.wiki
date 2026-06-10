@@ -272,6 +272,22 @@ Kokkuvõttes tunnen, et oli jällegi produktiivsem päev kui eelnevad päevad. S
 
 **Homme paremini:** Jällegi saame aina paremaks efektiivselt ja kiirelt töötades ning ilmselt homme on see veelgi parem. Samuti hakkame kõik vaikselt tähtsamate asjadega programmides harjuma, mis aitab iseseisvale töötamisele kaasa.
 
+10.06
+
+* Igaüks oma ülesannetega tegelemine
+* Arutlus kui tekib küsimusi
+
+**Tänaseks planeeritud:** Jätkasime jälle oma ülesannetega tegelemist. Kuna hetkel tundub, et asjad sujuvad, siis ei ole olnud vajadust meie senist päevaplaani muuta.
+
+**Saime tehtud:** Praegu tundub kõik plaani kohaselt minevat, kuna hakkame jõudma lähemale sellele, et nädala plaan valmis saada. Täna oli siiamaani arenduse osas kõige produktiivsem päev, kuna probleemide lahendamisele läks märkimisväärselt vähem aega, tänu millele saime oma energia arendamise peale panna. Arutasime jällegi väiksemate küsimuste osas, vahel pidasime nõu ka õppejõududega. Kõik said mingid osad programmist jälle valmis, mis on hästi. Kui kellelgi ülesanded otsa said, siis nad kas aitasid teisi või leidsid midagi, millega tegeleda.
+
+**Arutlused, otsused:** Arutlustega oli täna suhteliselt sarnaselt kui eile, suuri arutamisi ei olnud vaja teha. Enamasti tegelesime täna rohkem individuaalselt, vahepeal küsisime üksteiselt mõne asja kohta nõu. Terve grupiga arutamisi seekord väga ei olnud. Kui midagi mainida, siis oli üldiselt programmide ja tarkvaradega seonduvaid eripärade kõigile üle rääkimist. 
+
+**Märkimistvääriv sündmus:** Leidsime, et olime css-ga seoses mõned failid valesti teinud. Olime kasutanud elementide suuruste määramiseks piksleid, mis aga suurema monitori peal muudab suuresti kujundust. Selle vea kahtlus Carlina, Anette ja Õnne arutluse käigus lõunale minnes välja, pärast mida Õnne ja Anette uurisid selle kohta. Seejärel oli vaja osades failides kõikide suuruste ühikuid muutma hakata. See oli jällegi õppetund, mis kindlasti jätab selle css-i kirjutamise tingimuse paremini meelde.
+
+**Tööharjumused:** Töö sujus meeskonnas ka täna hästi, kõigil on tekkinud head tööharjumused selle osas, et kuidas oma tööd teha, abi küsida ja teisi aidata. 
+
+**Homme paremini:** Võib-olla oskame homme vigu paremini vältida nii, et proovime rohkem eelnevalt läbi mõelda, mis kohad võivad vigu tekitada ning kuidas neid ennetada.
 
 
 ### 2. nädal - 
