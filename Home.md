@@ -195,6 +195,9 @@ Hiljem kõnes selgus uus probleem: VS code ei lase mul main branch'ist faile fet
 CSS-i kujundamise käigus tekkis järgmine probleem: minu muudatuste salvestamine addGame.tsx failis ei toiminud. Päeva jooksul lahendas ka selle probleemi Martin. Lõuna ajal selgus lauaarvutiga ühendatud välise ekraani kasutamisel, et elementide suurused jäid samaks olenemata ekraani suurusest, sest kogu projektis olid kasutusel fikseeritud mõõtühikud (px). Kui Anette seda probleemi parandas, andsin ka omapoolseid soovitusi selle kohta, milline vw väärtus võiks kõige paremini sobida.
 Päeva lõpuks sain mängude lisamise vaate vormistatud nii värvilahenduse kui ka uute game step’ide paigutuse osas. Edaspidi ei liigu uue game step’i lisamisel elemendid enam allapoole, vaid paigutuvad kolmekaupa ridadesse. Hetkel on seal kõik mõõtmed veel fikseeritud, kuid need lähevad kas täna õhtul või reedel ümbertegemisele.
 
+11.06: Täna ma tarkvaraarenduse projektiga ei tegele, kuna olen laeva peal proovipäeval. Tunnen end süüdi puudumises, aga vajadusel olen õhtul teistele kättesaadav. Teavitasin gruppi sellest ette juba 04.06.
+
+
 
 #### [CAROLINA]
 
