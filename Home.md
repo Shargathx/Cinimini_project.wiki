@@ -301,6 +301,23 @@ Täna tegelesin terve päeva mängu vaate pildi kategooria stiili tegemisega. Ku
 
 **Homme paremini:** Võib-olla oskame homme vigu paremini vältida nii, et proovime rohkem eelnevalt läbi mõelda, mis kohad võivad vigu tekitada ning kuidas neid ennetada.
 
+11.06
+
+* Suhteliselt sama nagu ka eile (igaüks tegeles oma ülesannetega ja arutasid tiimikaaslastega kui vaja)
+
+**Tänaseks planeeritud:** Samamoodi jätkata sealt, kus pooleli jäime. Igaüks tegeleb endiselt oma ülesannetega ning arutab rühmakaaslastega kui tekib vajadust. 
+
+**Saime tehtud:** Kõik said oma ülesannetega tegeleda, suuremaid konflikte ei tekkinud. Hea on see, et kõik on üldisest töö kulgemisest hea ülevaate saanud ning oskavad paremini iseseisvalt tegeleda. Tundub, et täna tekkis veelgi vähem probleeme kui eile, kuna saadi põhiliselt arendamisega tegeleda. Seega saime intensiivsemalt oma projekti kallal töötada. 
+
+**Arutlused, otsused:** Täna väga terve tiimiga arutlusi ei tekkinud, kõik tegelesid oma ülesannetega. Ka küsimusi tekkis vähem, kuna eelneval päeval olime kõik omavahel ära rääkinud, et kes mida teeb. Täna oli siiamaani kõige vähesema arutamisega päev, kuna kõik fokuseerisid omadele asjadele. Samas on meil jagunenud nii, et umbes paaris/kolmekesi ikka vahel arutama omavahel, et kuidas oleks kõige parem mingit asja lahendada.
+
+**Märkimistvääriv sündmus:** Täna ei tekkinud ühtegi sellist probleemi, mis takistaks arendusega edasi tegeleda.
+
+**Tööharjumused:** Endiselt töö sujub hästi, kõigil on töö tegemise jaoks vajalikest programmidest ning harjumustest hea arusaam, täna jälle paremini kui eile.
+
+**Homme paremini:** Võib-olla võiksime natuke rohkem kõik koos mingite asjade üle arutada, et tiimina veel paremini töötada, kuid see pole siiani takistuseks olnud. 
+
+
 
 ### 2. nädal - 
 [MARTIN]
