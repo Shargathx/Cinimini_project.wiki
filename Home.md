@@ -235,6 +235,13 @@ Pärast pausi tegelesin mängu vaatega edasi, kuid nüüd üldise stiili osas. T
 
 Kokkuvõttes tunnen, et oli jällegi produktiivsem päev kui eelnevad päevad. Suuremaid probleeme seekord ei tekkinud, mis oli väga rõõmustav. Sain enamjaolt keskenduda arendusele, millega tundsin täna ennast veelgi kindlamalt, kuna nüüd on mul juba natuke kogemust. Ka probleemide lahendamine on andnud kindlust juurde, sest asjad on paremini selle tõttu meelde jäänud. Seekord sain ka ise teistele mõnede küsimustega abiks olla, mis oli tore.
 
+11.06
+
+* Game (mängu vaade) stiili tegemine pildi kategoorias
+
+Täna tegelesin terve päeva mängu vaate pildi kategooria stiili tegemisega. Kuna eile avastasime, et meie disain peaks olema rohkem kohanduv erinevate ekraanikuvadega, siis keskenusin täna ka sellele aspektile css-i kirjutades. See osutus natuke suuremaks ülesandeks kui arvasin, kuna seal on palju asju, mida arvesse tuleb võtta. Leidsin, et kohanduvaks disainiks oleks suuruste jaoks hea kasutada clamp() funktsiooni,, et erinevate suuruste kuvadega meie programm halb välja ei näeks. See aga nõudis iga suurust nõudva omaduse juures mõelda sellele kolm erinevat suurust (min, ideal, max). Nende tegemine võttis aega, kuna kõiki neid tuli läbi katsetada. Kasutasin katsetamiseks Anette idee järgi suuremat monitori. Samuti võttis aega elementide õige paigutus ja mõne omaduse välja nuputamine. See kõik oli suhteliselt väsitav protsess, kuna visuaalselt ei tundunud, nagu palju tööd oleks tehtud, kuid tegelikult oli vaja palju pisidetaile muuta. Märkasin vahepeal, et olen liiga kaua järjest sellega tegelenud, seega tegin väikese pausi, et aju puhata. Kui tagasi tulin, oli tööga palju kergem jätkata. Vahepeal arutasime ka Anettega omavahel üksteise tööde üle ning aitasime mõnda asja otsustada.
+
+Üldiselt oli tegus päev, kuna sain täielikult arendusega tegeleda ning tööd takistavaid probleeme ei tekkinud. Samas tundus päev natuke ebatõhus, kuna visuaalselt sain valmis vähem kui enne. Siiski on mul hea meel, et lõpuks mängu vaate põhiliselt korda sain ning jällegi arenesin selle protsessiga. 
 
 
 #### [TIIM]
