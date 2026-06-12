@@ -134,13 +134,14 @@ Päev 3 (10.06): Täna jagunes aeg selliste asjade vahel: koodi kontroll ja _bug
 Päev oli igatahes edukas: pildimängu funktsionaalsus ja disain on umbes 95% valmis. Tehniliselt on tulnud ette palju uusi lähenemisi ja koodijuppe, kus olen/oleme pidanud päris palju ka AI-le toetuma.
 Kuna Game.tsx fail venis juba 400 rea pikkuseks, otsustasin selle väiksemateks tükkideks lammutada. Aja kokkuhoiuks tegin suurema osa jälle AI abiga ära. Kood töötab, aga igaks juhuks täna veel üles ei lükka - homme võiks iga meeskonnaliige oma senini tehtud töö sellel _branchil_ üle vaadata ja veenduda, et tükeldamise käigus midagi katki ei läinud.
 
-Päev 4 (11.06):
+Päev 4 (11.06): Päeva jooksul lahendasin mõnigaid jooksvaid probleeme ja _merge_, ühtegi suurt probleemi ette ei sattunud. Mõningad komponendid olid tükeldamise käigus vahepeal katki läinud, seega tegelesin nende joonele saamisega. Peamine probleem on hetkel see, et me ei saa lisada mitut sammu ühes mängus, tekib CORS error. Õhtul tegelesin veel ca 5-6h backendiga, sain _CORS _errori lahendatud - tuli välja, et tegu on võltserroriga, mille tegelik põhjus peitus lihtsalt halvas pakendi saatmise (_JSON_) loogikas. Igaks juhuks lisasin backendi mõned read (_CorsConfig_), mis eemaldas võltserrorid. 
 
-Päev 5:
+Päev 5 (12.06): Kuna ma teadsin ette, et ma päeval koolis kohal olla ei saa, andsin neljanda päeva lõpus mõned ülesanded ja juhised, mida tänase päeva jooksul lahendada. Backendis sisse viidud muudatused olid jälle frontendi katki teinud, tegin selle korda. Rohkem loodetavasti backendi failide saatmis- ja salvestusloogikat muutma ei pea. Mulle on veits vastukarva see, et olen pidanud rohkelt toetuma AI-le. Ma saan küll koodist aru, kuid ise ma ilmselt sellist koodi hetkel valmis ei suudaks kirjutada, AI kasutab teistsugust lähenemisviisi ja muutujaid (nt HashMap). Küll aga sain backendi tänu AI abile korda. Testisin kõiki API call-e Postmaniga, kõik läksid läbi, salvestusid ja andsid viisaka _return _teate. 
+Samuti lisasin vaheharu _main_-i ja meie enda _branchide_ vahele, mis käituks kui _development branch_. Tänu sellele on meil loodetavasti alati stabiilne _main branch_ olemas ja sinna _merge_-in vaid täielikud ja kontrollitud muutused ja _feature_-id.
 
-Päev 6:
+Päev 6 (13.06): 
 
-Päev 7:
+Päev 7 (14.06): 
 
 Päev 8:
 
