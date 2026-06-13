@@ -139,7 +139,7 @@ Päev 4 (11.06): Päeva jooksul lahendasin mõnigaid jooksvaid probleeme ja _mer
 Päev 5 (12.06): Kuna ma teadsin ette, et ma päeval koolis kohal olla ei saa, andsin neljanda päeva lõpus mõned ülesanded ja juhised, mida tänase päeva jooksul lahendada. Backendis sisse viidud muudatused olid jälle frontendi katki teinud, tegin selle korda. Rohkem loodetavasti backendi failide saatmis- ja salvestusloogikat muutma ei pea. Mulle on veits vastukarva see, et olen pidanud rohkelt toetuma AI-le. Ma saan küll koodist aru, kuid ise ma ilmselt sellist koodi hetkel valmis ei suudaks kirjutada, AI kasutab teistsugust lähenemisviisi ja muutujaid (nt HashMap). Küll aga sain backendi tänu AI abile korda. Testisin kõiki API call-e Postmaniga, kõik läksid läbi, salvestusid ja andsid viisaka _return _teate. 
 Samuti lisasin vaheharu _main_-i ja meie enda _branchide_ vahele, mis käituks kui _development branch_. Tänu sellele on meil loodetavasti alati stabiilne _main branch_ olemas ja sinna _merge_-in vaid täielikud ja kontrollitud muutused ja _feature_-id.
 
-Päev 6 (13.06): 
+Päev 6 (13.06): Minimaalne tegevus, peamiselt puhkepäev. Pisut timmisin fronti ja backi, endiselt sama probleem, ei saa frondist saata mitut faili backi normaalselt, oleks vaja see kuidagi lahendada. Väikene code cleanup.
 
 Päev 7 (14.06): 
 
