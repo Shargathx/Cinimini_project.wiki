@@ -168,6 +168,15 @@ Aitasin tehniliste probleemidega, ning arendasin mÄngule süsteemi mis näitab 
 Päev 3:
 Arendasin helile reverbi lisamise võimaluse ja videole video kiiremaks panemise ja reverse võimaluse.
 
+Päev 4:
+Lisasin mängude "Edit" ja "Delete" nupud/ ja ühendused. Lisasin veel mängu sammude loenduri
+
+Päev 5:
+Aitasin arendada mitme meedia faili lisamist, kuid jäi veel poolikuks
+
+Päev 6:
+Lisasime mitme sammu ja faili lisamise võimaluse, lisasin piltide/sammude vahetamise võimaluse ja parandasin loendurit
+
 #### [ANETTE]
 
 08.06
