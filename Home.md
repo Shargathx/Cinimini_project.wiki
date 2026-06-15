@@ -163,7 +163,10 @@ Päev 1:
 Palju midagi ei toimunud, jagasime ülesandeid ning aitasin tiimikaaslasi tehniliste probleemidega. 
 
 Päev 2:
-Aitasin tehniliste probleemidega, ning arendasin mÄngule süsteemi mis näitab korrektseid funktsioone mängu puhul, ning arendasin heli mängule tagurpidi mängimise võimaluse ning reverbi lisamise
+Aitasin tehniliste probleemidega, ning arendasin mÄngule süsteemi mis näitab korrektseid funktsioone mängu puhul, ning arendasin heli mängule tagurpidi mängimise
+
+Päev 3:
+Arendasin helile reverbi lisamise võimaluse ja videole video kiiremaks panemise ja reverse võimaluse.
 
 #### [ANETTE]
 
