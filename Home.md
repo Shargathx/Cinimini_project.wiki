@@ -256,6 +256,24 @@ Täna tegelesin terve päeva mängu vaate pildi kategooria stiili tegemisega. Ku
 
 Üldiselt oli tegus päev, kuna sain täielikult arendusega tegeleda ning tööd takistavaid probleeme ei tekkinud. Samas tundus päev natuke ebatõhus, kuna visuaalselt sain valmis vähem kui enne. Siiski on mul hea meel, et lõpuks mängu vaate põhiliselt korda sain ning jällegi arenesin selle protsessiga. 
 
+12.06
+
+* Mängu vaatega tegelemine suurel ekraanil
+
+Tegelesin jätkuvalt mängu vaate stiili tegemisega. Seekord vaatasin seda läbi suure ekraani ning ka seal tuli välja detaile, mida muutma pidin. Kõige suurem katsumus seisnes gridi ja elementide paigutuse probleemidega. Alguses, kui mängu vaadet suure ekraani peal vaatasin, muutus see keritavaks, mida me ei taha (täisekraanil), seega pidin hakkama vaatama, kus võib probleem seisneda. Algul üritasin üksi vigu leida ning hiljem küsisin ka Anettelt, et kas tal on ideid, kuidas seda parandada. Keritavuse saime koos eemaldatud, pärast mida hakkasin tegelema sellega, et mängu vaade ka akna väiksemaks tegemisel normaalne välja näeks. Ka seal tuli ette päris palju katsumusi, millele osaliselt otsisin lahendust internetist ja osaliselt küsisin tehisintellekti (Google Gemini) käest. Osadele probleemidele leidsin lahenduse, nagu, et jalus ei liiguks üles poole akna väiksemaks tegemisel ja et infonuput ei hakkaks pildi sisse lõikama. Üks probleem, millega tegelema hakkasin, kuid lahendust ei olnud veel leidnud, oli see, et veebiakna laiuse vähendamisel pilt lõikas mingil kaugusel ära. Sellele sain vastuse õppejõu Andrus Rinde käest. Ta andis ka muid reageeriva disaini soovitusi. Sain teada, et olin pildi osale liiga suure minimaalse väärtuse andnud, mistõttu see ei mahtunud gridi sisse ära. Ka Õnnega arutasime mõne visuaalse poolega seotud küsimuste osas. Kui mõni süsteemi viga tuli, siis kirjutasin sellest Martinile.
+
+Üldiselt oli õnnestunud päev, kuna sain mõned olulised probleemid lahendatud. Samas oli stressirohke asjaolu, et pealtnäha lihtsatele vigadele läks oodatust kauem aega. Õnneks sain nende kohtade pealt jälle targemaks ning oskan neid edaspidi kiiremini lahendada.
+
+15.06
+
+* Mängu vaates mängu nime ja kirjelduse probleemi lahendamine
+* Mängu vaates gridi uuendamine
+* Mängu vaates slaiderite kõikides brauserites ühtselt nähtavaks tegemine
+
+Tänane päev algas sellest, et üritasin lahendama hakata viga, mis terve mängu vaate tegemise ajal lahendust polnud leidnud. Nimelt jäi mängu nimi, mis oli h1, alati kirjelduse, mis on h3, alla, kuigi järjekord html-s oli õige ja css-s lisasin ka eraldi järjekorra jaoks omadused. Otsisin materjali internetist, küsisin nii Geminilt kui ka Chat GPT-lt ning konsulteerisin tiimikaaslastega probleemist, kuid ükski lahendus ei olnud õige. Tegelesin sellega mitu tundi ning hakkasin juba mõtlema, et pean koodi loogika täiesti teistsuguseks tegema, kuid siis Chat GPT-lt potentsiaalsete vigade küsimisel avastasin, milles probleem oli. Tuli välja, et sellel elemendil oli automaatselt küljes css atribuut “position absolute”, mis ei lasknud sellel gridis õigesse kohta minna. Selle pidin muutma “position:static”-ks ning probleem lahenes. See oli suur kergendus, kui selle korda sain, kuid samas oli see ka väga tüütu, kuna tegelesin sellega mitu päeva ning täna mitu tundi ning asi oli väga lihtsalt lahendatav. Mõistsin, et see tuleb vähesest kogemusest ning ma ei osanud sellise asja peale tulla. Pärast seda sain Martinilt teada, et tema vaates ei näe slaiderid normaalsed välja. Alguses ma ei osanud arvata, milles asi, kuid siis tuli mulle meelde, et erinevates brauserites ei toimi ühene slaiderite stiili tegemine (webkit). Seega hakkasin nende kujundust universaalsemaks tegema. Täiesti valmis sellega ei jõudnud, kuid palju teha ei jäänud. Samuti tegin game.css faili väiksemateks osadeks, kuna seal failis hakkas kood juba üle 300 rea minema. Lisasin eraldi juurde pildi mängu css faili GameImage.ss.
+
+Kokkuvõttes oli edukas päev, kuna sain mitu probleemi lahendatud. Siiski hakkas natuke muret tekitama tähtaja saabumine, kuna tööd veel jätkub. Õnneks on mängu üldises vaates põhilised probleemid lahendatud, kuid kardan, et tuleb veel ette ootamatusi.
+
 
 #### [TIIM]
 
