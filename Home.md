@@ -372,6 +372,24 @@ Kokkuvõttes oli edukas päev, kuna sain mitu probleemi lahendatud. Siiski hakka
 
 **Homme paremini:** Võib-olla võiksime natuke rohkem kõik koos mingite asjade üle arutada, et tiimina veel paremini töötada, kuid see pole siiani takistuseks olnud. 
 
+12.06
+
+* Oma ülesannetega tegelemine.
+* Gruppidesse jaotatud, kes tegeleb rohkem disaini poolega ja kes funktsionaalsustega.
+
+**Tänaseks planeeritud:** Jätkata eile pooleli jäänud ülesannetega. Martin jagas ka eelneval õhtul ülesandeid ning vaatas üle, kas kõigil tänaseks tegevust on. Me ei ole oma päevaplaani muutnud, kuna siiamaani on see hästi toiminud.
+
+**Saime tehtud:** Osaliselt oli osa grupist kodus, seega suhtlus toimus täna rohkem sõnumites. Sellega aga eriti probleeme ei tekkinud, kuna kõigil olid oma tegevused olemas ning olime üksteisele kättesaadavad. Tüdrukutega kohapeal arutasime disainiga seonduvate küsimuste üle ning poisid tegelesid funktsionaalsuste ja backendi teemadega. Kõik saime jällega mingi ülesanded tehtud, mis me enda jaoks planeerisime. Lünkasid töö tegemisel meile vahele ei tekkinud, kuna ülesanded olid meil jagatud ja vajadusel aitasime üksteist. Mõningaid probleeme küll tekkis, kuid need saime üsna kiiresti omavahel arutades lahendatud.
+
+**Nädala plaani täitumine:** Üldiselt saime palju asju tehtud, mis meil plaanis oli selleks nädalaks, kuid mõned asjad jäid siiski veel pooleli. “Väljade täitmisel teksti kontrollimine, trimmimine, enterid=uus rida” pole veel jõudnud teha ning css pole ka veel ootamatuste tõttu täiesti korras. Valmis on: mitme meediafaili mängu lisamine, pildi funktsionaalsused, heli funktsionaalsused, video funktsionaalsused, css mängu nimekiri, css avaleht, css kategooriate leht, osaliselt css pildi mängu vaade, pildi fullscreen, mängu "kustutamine", mängu kustutamise nupu css, mängu muutmine, õpetaja info nupp teha, mängus meediafailide counter. Oleme päris palju valmis saanud, mis on hästi. Samas on meil veel umbes pool nimekirjast vaja järgmise nädalaga valmis saada, mis on natuke murettekitav, kuna võib ette tulla ootamatusi.
+
+**Arutlused, otsused:** Enamus päevast jagunes meie tiim kaheks, kus arutasime omavahel vastavaid enda teemakohaseid küsimusi. Samuti arutasime natuke ka järgmise nädala kohta, et mida peaks veel valmis saama, kuidas tööd jaotada ning kui kiire asjadega on.
+
+**Märkimistvääriv sündmus:** Kuigi kaks liiget viiest, kes on samuti tiimis rohkema kogemusega, tegid kaugtööd, siis meil ei tekkinud sellest konflikti ning töö ei seiskunud.
+
+**Tööharjumused:** Kõigil on tekkinud hea töötamise rutiin ning oskame kõik peaaegu iseseisvalt oma ülesannete tegemise ja üleslaadimisega tegeleda. Samuti töötavad kõik kohusetundlikult kaasa.
+
+**Järgmine nädal paremini:** Üldiselt on siiamaani kõik hästi sujunud. Peaksime võib-olla rohkem vaatama, et mis asju me jõuame ära teha selle aja jooksul, mis meil jäänud on ning mida ei jõua.
 
 
 ### 2. nädal - 
