@@ -196,6 +196,30 @@ Grupiga arutasime, et milline peaks olema mängu vaate layout grid. Sellega hakk
 Ikoone oleme otsustanud võtta Figma prototüübist, laadides need alla svg failidena.  
 Päeva lõpuks tunnen väsimust. Kui jõuan hakkan homme tegelema pildi mängus slaideritega või üldiselt vaate kujundusega.
 
+10.06 - 
+* Lisasin projektile react markdown plugina, millega saan hashtagide abil panna txt failis paika tekstide astmed nagu headerid, lõigud ja listid. See lihtsustab, et ei pea teksti hardcode-ima HTML-is. 
+* Tegelesin fontide suurustega popupis “TUTVU KATEGOORIATEGA” teksti põhjal, sest see on kõige pikem ning raske mahutada popup konteinerisse. Lõpuks sain seal paika nii, et tekst mahtus kasti.
+* Kuna mulle meeldib kujundust tehes näha teisel ekraanil täismahus oma tööd, ühendasin oma arvuti laua monitoriga ning kui nihutasin avatud veebilehe suurele ekraanile leidsime, et disain ei kasva olenevalt ekraani suurusele, sest oleme kasutanud piksleid. Kujundus ei scale-i olukorras, kus ühendatakse hdmi-ga teine ekraan ning seadistatakse nii, et teine ekraan on laiendus algsele ning lohistatakse vaade teisele monitorile. Kuna õpetajad projektoreid tihti just nii kasutavad on see väga kriitiline probleem.
+* Probleemi lahendamiseks hakkasime kasutama ühikut vw pikslite asemel ning muuta tuleb kõik seni tehtud CSS failid.
+
+Üsna keeruline oli TUTVU KATEGOORIATEGA popupi teksti mahutada kasti ning ma pole eriti rahul, sest tekst on liiga väike. Algatuseks jätan selle aga nii, et saaks liikuda edasi teiste asjadega.
+Ekraani suuruse järgi kujunduse muutumine on äärmiselt suur probleem aga oleme tüdrukutega väga õnnelikud, et leidsime selle nii vara ning saame selle arvesse võtta edasise disaini tegemisel ning parandada vanad failid. Hullem oleks, kui oleksime selle leidnud näiteks oma tööd esitledes või peale arendust. Skaleeruvat disaini ei ole me väga palju eelnevalt õppeainetes käsitlenud aga hakkame seda õppima. Kuna võtsime pikslite asemel kasutusse vw on raske pikslite suuruseid otseselt ümber teisendada ning peab natuke ikkagi vaatama, mis tulemus on. 
+
+11.06 -
+* Kujunduse ühikute muutmine kasutades clamp() ning pannes min px, eelistatud suurus vw-s ja max px arv.
+* “MEIST” ja “MIS ON MINIKINO” popupide tekstide kujundus ja kastide suurused.
+* Kujunduse testimine klassiruumi projektoril.
+
+Kuna vw-d kasutades disain ei muutu piisavalt skaleeritavaks võtsime tehisintellekti ettepanekul kasutusele clamp(). Alguses sain aru, et kriitiline on need panna eriti tekstidele aga lõpuks oli lihtsam kasutada seda igal pool võttes eelnevalt paika pandud piksli suurused minimaalseks suuruseks. ülejäänud teisendused lasime tehisintellektil paika panna. Siis hakkasin tuunima tehisintellektilt saadud suuruseid.  
+Vahepeal testisin ka klassi ekraanil suuruseid ning muresid oli jaluse ja päisega, mille tegin CSS-is korda kasutades vh mitte vw ühikut.
+
+12.06 - 
+* “TUTVU KATEGOORIATEGA” popup scrollbar
+* vh jalusel ja päisel paika andis meile võimaluse main conteineri suurus määrata ning elemente keskele paigutada avalehel ja kategooriate lehel.
+
+Otsustasin lõpuks, et “TUTVU KATEGOORIATEGA” popupi teha scrollitavaks, et saaks fonti suuremaks teha. Scrollitavus jääb küll ainult väiksemate ekraanide puhul algatuseks, kui soovime suurtel ekraanidel teha viimistluse ajal fonte suuremaks tuleb see ka suuremal ekraanil. Scrollbariga oli üsna palju probleeme, kuna pidi selle jaoks veel lisa konteineri tegema, sest vajasin, et scrollbar ei oleks liiga pikk, mille korral ta läks popupi sulgemise nupu peale. 
+Selle korda saamisega oli päris palju probleeme, kuna tekst tahtis liikuda valele kohale. Lõpuks võtsin kasutusele sisse ehitatud scrollbari kujunduse muutmise otse, et saaksin selle lühemaks teha.
+
 
 #### [ÕNNE]
 
@@ -215,7 +239,7 @@ Päeva lõpuks sain mängude lisamise vaate vormistatud nii värvilahenduse kui 
 #### [CAROLINA]
 
 08.06
-* koos Rolandiga ja Martiniga probleemi lahendamine frontendis olevate failide vahel.
+* Koos Rolandiga ja Martiniga probleemi lahendamine frontendis olevate failide vahel.
 * CategoryGames css- i tegemine. Mõned muudatused CategoryGames.tsx failis, kus lisasin html elementidele klassinimed. Css-s lisasin Category.css põhjal vajalikud muudatused.
 
 Kõigepealt arutasin Rolandi ja Martiniga minu arvutis veebilehe vaates olevat probleemi, kus backendi andmed ei tulnud frontendi läbi. See oli üsna pikk protsess, kus proovisime palju asju läbi, kuid lõpuks saime selle korda. See oligi minu jaoks päevas suurem ebaõnnestumine just aja kao tõttu. Lõpuks ei saanudki me täpselt aru, kus viga oli, kuna jõudsime sama koodini välja, kust alustasime. Kuigi see võttis aega ja sellel ajal oleks saanud muid asju teha, siis sain läbi vigade asjadest paremini aru. 
@@ -227,7 +251,7 @@ Kokkuvõttes oli päevas nii häid kui ka halbu aspekte. Tekitas muret see, et p
 09.08
 * Lõpetasin CategoryGame-le css-i tegemise. See hõlmas tsx failis funktsiooni sisu muutmist ning css-i koodi kirjutamist.
 * Arutasin Martiniga, kuidas mängu vaatele grid teha ning valmistusin selle tegemiseks.
-* Martin aitas mul VS Codeis ja GitHubis projekti uuesti ühendada
+* Martin aitas mul VS Codeis ja GitHubis projekti uuesti ühendada.
 
 Täna tundsin ennast projekti koodi kirjutamisel palju enesekindlamalt. Kuna eile alustasin juba CategoryGame-i css-i tegemist, siis sain sellega täna tempokamalt tegeleda ja eriti takistusi ei esinenud. Küsisin ka teistelt nõu mõne stiili puudutava küsimuse osas. Sellega tegelesin paar tundi.
 
@@ -239,8 +263,8 @@ Kokkuvõttes oli täna produktiivsem päev kui eile, sest minu programmidega seo
 
 10.06
 
-* Mängu vaatele gridi tegemine
-* Mängu vaate slaideritele stiili tegemine
+* Mängu vaatele gridi tegemine.
+* Mängu vaate slaideritele stiili tegemine.
 
 Kõigepealt alustasin mängu vaatele gridi tegemisega. Alustasin kõigepealt gridi joonise tegemisega, et näha, kuidas see välja peaks nägema hakkama. Seejärel otsisin välja vajalikud materjalid, et mul oleks mille järgi teha, kuna päris meeles see veel ei olnud. Üldiselt sujus kõik hästi, natuke oli raskusi gridis olevate vahede õigesti paigutamisega, kuna ma polnud kindel milliseid ühikuid kasutada ja millistest kohtades “auto” vahesid kasutada. Samuti tekkis probleem ka kahe pealkirjaga, mida ma korda veel ei saanud. Üldiselt läks sellega kõik hästi, mis oli rõõmustav.
 
@@ -250,7 +274,7 @@ Kokkuvõttes tunnen, et oli jällegi produktiivsem päev kui eelnevad päevad. S
 
 11.06
 
-* Game (mängu vaade) stiili tegemine pildi kategoorias
+* Game (mängu vaade) stiili tegemine pildi kategoorias.
 
 Täna tegelesin terve päeva mängu vaate pildi kategooria stiili tegemisega. Kuna eile avastasime, et meie disain peaks olema rohkem kohanduv erinevate ekraanikuvadega, siis keskenusin täna ka sellele aspektile css-i kirjutades. See osutus natuke suuremaks ülesandeks kui arvasin, kuna seal on palju asju, mida arvesse tuleb võtta. Leidsin, et kohanduvaks disainiks oleks suuruste jaoks hea kasutada clamp() funktsiooni,, et erinevate suuruste kuvadega meie programm halb välja ei näeks. See aga nõudis iga suurust nõudva omaduse juures mõelda sellele kolm erinevat suurust (min, ideal, max). Nende tegemine võttis aega, kuna kõiki neid tuli läbi katsetada. Kasutasin katsetamiseks Anette idee järgi suuremat monitori. Samuti võttis aega elementide õige paigutus ja mõne omaduse välja nuputamine. See kõik oli suhteliselt väsitav protsess, kuna visuaalselt ei tundunud, nagu palju tööd oleks tehtud, kuid tegelikult oli vaja palju pisidetaile muuta. Märkasin vahepeal, et olen liiga kaua järjest sellega tegelenud, seega tegin väikese pausi, et aju puhata. Kui tagasi tulin, oli tööga palju kergem jätkata. Vahepeal arutasime ka Anettega omavahel üksteise tööde üle ning aitasime mõnda asja otsustada.
 
@@ -258,7 +282,7 @@ Täna tegelesin terve päeva mängu vaate pildi kategooria stiili tegemisega. Ku
 
 12.06
 
-* Mängu vaatega tegelemine suurel ekraanil
+* Mängu vaatega tegelemine suurel ekraanil.
 
 Tegelesin jätkuvalt mängu vaate stiili tegemisega. Seekord vaatasin seda läbi suure ekraani ning ka seal tuli välja detaile, mida muutma pidin. Kõige suurem katsumus seisnes gridi ja elementide paigutuse probleemidega. Alguses, kui mängu vaadet suure ekraani peal vaatasin, muutus see keritavaks, mida me ei taha (täisekraanil), seega pidin hakkama vaatama, kus võib probleem seisneda. Algul üritasin üksi vigu leida ning hiljem küsisin ka Anettelt, et kas tal on ideid, kuidas seda parandada. Keritavuse saime koos eemaldatud, pärast mida hakkasin tegelema sellega, et mängu vaade ka akna väiksemaks tegemisel normaalne välja näeks. Ka seal tuli ette päris palju katsumusi, millele osaliselt otsisin lahendust internetist ja osaliselt küsisin tehisintellekti (Google Gemini) käest. Osadele probleemidele leidsin lahenduse, nagu, et jalus ei liiguks üles poole akna väiksemaks tegemisel ja et infonuput ei hakkaks pildi sisse lõikama. Üks probleem, millega tegelema hakkasin, kuid lahendust ei olnud veel leidnud, oli see, et veebiakna laiuse vähendamisel pilt lõikas mingil kaugusel ära. Sellele sain vastuse õppejõu Andrus Rinde käest. Ta andis ka muid reageeriva disaini soovitusi. Sain teada, et olin pildi osale liiga suure minimaalse väärtuse andnud, mistõttu see ei mahtunud gridi sisse ära. Ka Õnnega arutasime mõne visuaalse poolega seotud küsimuste osas. Kui mõni süsteemi viga tuli, siis kirjutasin sellest Martinile.
 
@@ -266,9 +290,9 @@ Tegelesin jätkuvalt mängu vaate stiili tegemisega. Seekord vaatasin seda läbi
 
 15.06
 
-* Mängu vaates mängu nime ja kirjelduse probleemi lahendamine
-* Mängu vaates gridi uuendamine
-* Mängu vaates slaiderite kõikides brauserites ühtselt nähtavaks tegemine
+* Mängu vaates mängu nime ja kirjelduse probleemi lahendamine.
+* Mängu vaates gridi uuendamine.
+* Mängu vaates slaiderite kõikides brauserites ühtselt nähtavaks tegemine.
 
 Tänane päev algas sellest, et üritasin lahendama hakata viga, mis terve mängu vaate tegemise ajal lahendust polnud leidnud. Nimelt jäi mängu nimi, mis oli h1, alati kirjelduse, mis on h3, alla, kuigi järjekord html-s oli õige ja css-s lisasin ka eraldi järjekorra jaoks omadused. Otsisin materjali internetist, küsisin nii Geminilt kui ka Chat GPT-lt ning konsulteerisin tiimikaaslastega probleemist, kuid ükski lahendus ei olnud õige. Tegelesin sellega mitu tundi ning hakkasin juba mõtlema, et pean koodi loogika täiesti teistsuguseks tegema, kuid siis Chat GPT-lt potentsiaalsete vigade küsimisel avastasin, milles probleem oli. Tuli välja, et sellel elemendil oli automaatselt küljes css atribuut “position absolute”, mis ei lasknud sellel gridis õigesse kohta minna. Selle pidin muutma “position:static”-ks ning probleem lahenes. See oli suur kergendus, kui selle korda sain, kuid samas oli see ka väga tüütu, kuna tegelesin sellega mitu päeva ning täna mitu tundi ning asi oli väga lihtsalt lahendatav. Mõistsin, et see tuleb vähesest kogemusest ning ma ei osanud sellise asja peale tulla. Pärast seda sain Martinilt teada, et tema vaates ei näe slaiderid normaalsed välja. Alguses ma ei osanud arvata, milles asi, kuid siis tuli mulle meelde, et erinevates brauserites ei toimi ühene slaiderite stiili tegemine (webkit). Seega hakkasin nende kujundust universaalsemaks tegema. Täiesti valmis sellega ei jõudnud, kuid palju teha ei jäänud. Samuti tegin game.css faili väiksemateks osadeks, kuna seal failis hakkas kood juba üle 300 rea minema. Lisasin eraldi juurde pildi mängu css faili GameImage.ss.
 
