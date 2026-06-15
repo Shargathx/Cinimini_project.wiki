@@ -383,13 +383,29 @@ Kokkuvõttes oli edukas päev, kuna sain mitu probleemi lahendatud. Siiski hakka
 
 **Nädala plaani täitumine:** Üldiselt saime palju asju tehtud, mis meil plaanis oli selleks nädalaks, kuid mõned asjad jäid siiski veel pooleli. “Väljade täitmisel teksti kontrollimine, trimmimine, enterid=uus rida” pole veel jõudnud teha ning css pole ka veel ootamatuste tõttu täiesti korras. Valmis on: mitme meediafaili mängu lisamine, pildi funktsionaalsused, heli funktsionaalsused, video funktsionaalsused, css mängu nimekiri, css avaleht, css kategooriate leht, osaliselt css pildi mängu vaade, pildi fullscreen, mängu "kustutamine", mängu kustutamise nupu css, mängu muutmine, õpetaja info nupp teha, mängus meediafailide counter. Oleme päris palju valmis saanud, mis on hästi. Samas on meil veel umbes pool nimekirjast vaja järgmise nädalaga valmis saada, mis on natuke murettekitav, kuna võib ette tulla ootamatusi.
 
-**Arutlused, otsused:** Enamus päevast jagunes meie tiim kaheks, kus arutasime omavahel vastavaid enda teemakohaseid küsimusi. Samuti arutasime natuke ka järgmise nädala kohta, et mida peaks veel valmis saama, kuidas tööd jaotada ning kui kiire asjadega on.
+**Arutlused, otsused:** Enamus päevast jagunes meie tiim kaheks, kus arutasime omavahel vastavaid enda teemakohaseid küsimusi. Samuti arutasime natuke ka järgmise nädala kohta, et mida peaks veel valmis saama, kuidas tööd jaotada ning kui kiire asjadega on. Samuti tutvustas Martin meile uut branchi “development” ning sellega kaasnevaid töötamise muudatusi.
 
 **Märkimistvääriv sündmus:** Kuigi kaks liiget viiest, kes on samuti tiimis rohkema kogemusega, tegid kaugtööd, siis meil ei tekkinud sellest konflikti ning töö ei seiskunud.
 
 **Tööharjumused:** Kõigil on tekkinud hea töötamise rutiin ning oskame kõik peaaegu iseseisvalt oma ülesannete tegemise ja üleslaadimisega tegeleda. Samuti töötavad kõik kohusetundlikult kaasa.
 
 **Järgmine nädal paremini:** Üldiselt on siiamaani kõik hästi sujunud. Peaksime võib-olla rohkem vaatama, et mis asju me jõuame ära teha selle aja jooksul, mis meil jäänud on ning mida ei jõua.
+
+15.06
+
+* Kõik oma ülesannetega tegelemine.
+
+**Tänaseks planeeritud:** Jätkata individuaalsete ülesannetega. Kõigil on teada, millega nemad tegelema peavad. 
+
+**Saime tehtud:** Igaüks saime mingid ülesanded tehtud, millega oli vaja tegeleda. Suuri tööd takistavaid probleeme ei tekkinud, saime arendusega intensiivselt tegeleda. 
+
+**See nädal vaja ära teha:** Ülesanded, mis veel teha on: css mängudes, css mängu lisamisele, väljade täitmisel teksti kontrollimine, trimmimine, enterid=uus rida, headeri nupud ja popupid, video fullscreen, mängu muutmise nupu css, EditGame.tsx tegemine (saadab Patch teenuse), EditView.tsx component tegemine (view toob ära gameId põhjal mängu ja data), kasutaja tegemine, kasutaja kustutamine, kasutaja muutmine, kontodepõhine mängude loomine, kontodepõhine mängude muutmine, kontodepõhine mängude kustutamine. Tegevust veel on, mis on natuke stressirohke, kuid proovime kõik maksimaalselt asjade tehtud saamiseks panustada.
+
+**Arutlused, otsused:** Jällegi peamised arutlused olid arendusega seoses, kui kellelgi oma ülesannetega küsimusi või mingeid ideid tekkis. Omavahel oleme suhtlemises palju julgemaks saanud, st arutame kindlasti, kui mingi uus mõte tuleb, samuti küsime alati, kui tekib probleeme. Varem olime rohkem gruppidesse jaotunud, kuid nüüd oleme rohkem kõik omavahel suhelnud.
+
+**Märkimistvääriv sündmus:** Töö sujus hästi ning tavapäraselt, ei oska midagi eraldi välja tuua.
+
+**Homme paremini:** Hetkel ei oska selles osas midagi kirjutada. Töö sujub, suuri probleeme täna ei tekkinud.
 
 
 ### 2. nädal - 
