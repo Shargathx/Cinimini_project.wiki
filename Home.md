@@ -238,7 +238,8 @@ Päeva lõpuks sain mängude lisamise vaate vormistatud nii värvilahenduse kui 
 
 15:06: Täna ma kooli ei tulnud tervislikel põhjustel, aga olin valmis olema vajaduse korra grupile kättesaadav Discord'i ja Messenger'i kaudu. Funktsionaalseks muutusin alles siis kui teised olid praktika raames koolist lahkunud. VScode avamisel selgus et minu branch oli kelllegi teise omaga ühendatud ja edasi arendatud eelneva addGame.css failiga. Merge errorite vältimiseks täiendasin oma koodi ja jätsin selle commitimata. Tegin ka valmis koodidest igaks juhuks Notepd++'i koopiad. Ja vaatasin SCRUM tabelis veel pooleli olevaid ülesandeid mida järgneval hommikul alustada.
 
-16.06: Tegelesin hommikul rongis SCRUM tabeliga ning selle täitmisega, et olla kursis mis on tehtud ja mis veel tegemata. Sealt valisin ka pooliku veel tegemata ülesande, mida alustada, sest jõuan täna esimesena kooli. 
+16.06: Tegelesin hommikul rongis SCRUM tabeliga ning selle täitmisega, et olla kursis mis on tehtud ja mis veel tegemata. Sealt valisin ka pooliku veel tegemata ülesande, mida alustada, sest jõuan täna esimesena kooli. Koolis tegutsesin game.tsx ja game.css failiga, lisades mängusisestele popupide nuppudele ikoonid. Samuti muutsin muutsin ka addGame faili  selliseks nagu mul eelnevalt koopiasse oli jäetud. Lisaks panin sinna esialgse koodijupi mis lisab lehel igale lisatud tekstireale ette "•" elemendi. Hetkel on küll tegu tavalise tekstiga, aga plaan on luua see loeteluks. Muuta on vaja ka veel kustuta nuppu. Hetkeseisuga on addGame nii valmis kui võimalik ilma tsx faili muutmata. Valminud on ka esitluse põhi.
+Edaspidi hakkan tegelema GameVideo.css faili loomisega ning addGame täiendamisega. Kuna css vaate poolest on updateGame ja addGame enamike sarnasustega, plaanin tegeleda ka updateGame.css failiga. 
 
 
 #### [CAROLINA]
