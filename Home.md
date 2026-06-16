@@ -234,6 +234,11 @@ Päeva lõpuks sain mängude lisamise vaate vormistatud nii värvilahenduse kui 
 
 11.06: Täna ma tarkvaraarenduse projektiga ei tegele, kuna olen laeva peal proovipäeval. Tunnen end süüdi puudumises, aga vajadusel olen õhtul teistele kättesaadav. Teavitasin gruppi sellest ette juba 04.06.
 
+12.06: Jõudsin kooli tund peale laevalt lahkumist. tegelesin addGame.css faili mõõtühikutega. Anette soovitusel võtsin kasutusele clamp() ning kasutasin eelnevalt kasutatud mõõtmeid miinimumväärtusena. Samuti lisasin ka "kustuta samm" nupule kujunduse. Töö sai valmis aga mitte commit'itud. Enne lahkumist leppisin Anette ja Carolinaga kokku, kes mis mängu kujundusega tegeleb ning jäin selle game.css faili vabanemist ootama, sest kõigi mängude puhul on tegu sama css failiga. Kokkuvõttes oli tegu väga lühikese päevaga, jõudsin kooli mitu tundi hiljem ja lahkusin ka esimesena sest vajadus oli ühistranspordiga kindalks kellaks koju jõuda .
+
+15:06: Täna ma kooli ei tulnud tervislikel põhjustel, aga olin valmis olema vajaduse korra grupile kättesaadav Discord'i ja Messenger'i kaudu. Funktsionaalseks muutusin alles siis kui teised olid praktika raames koolist lahkunud. VScode avamisel selgus et minu branch oli kelllegi teise omaga ühendatud ja edasi arendatud eelneva addGame.css failiga. Merge errorite vältimiseks täiendasin oma koodi ja jätsin selle commitimata. Tegin ka valmis koodidest igaks juhuks Notepd++'i koopiad. Ja vaatasin SCRUM tabelis veel pooleli olevaid ülesandeid mida järgneval hommikul alustada.
+
+16.06: Tegelesin hommikul rongis SCRUM tabeliga ning selle täitmisega, et olla kursis mis on tehtud ja mis veel tegemata. Sealt valisin ka pooliku veel tegemata ülesande, mida alustada, sest jõuan täna esimesena kooli. 
 
 
 #### [CAROLINA]
