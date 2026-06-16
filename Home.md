@@ -141,11 +141,11 @@ Samuti lisasin vaheharu _main_-i ja meie enda _branchide_ vahele, mis käituks k
 
 Päev 6 (13.06): Minimaalne tegevus, peamiselt puhkepäev. Pisut timmisin fronti ja backi, endiselt sama probleem, ei saa frondist saata mitut faili backi normaalselt, oleks vaja see kuidagi lahendada. Väikene code cleanup.
 
-Päev 7 (14.06): 
+Päev 7 (14.06): Puhkepäev.
 
-Päev 8:
+Päev 8 (15.06): Peamine saavutus see päev oli hetk, kus ma koos Jaagup Kippariga vaatasin oma koodi ja veidi arutasime seda __unique_key__ probleemi ning läbi selle sain palju mõtteainet ja mõned uued ideed. Hiljem õhtul kodus sain PATCH-meetodi osaliselt tööle. Muidu kulges päev merge-isid hallates ja töid kontrollides, peamine osalus oligi PATCH-meetodiga tegelemine.
 
-Päev 9:
+Päev 9 (16.06): PATCH-meetodi täielik tööle saamine, omajagu AI-lt abi saades, kuna tegemist oli osaliselt võõra teemaga (see läks vahepeal korra katki, kuid kiiresti parandasin ära). Samuti sain kliendiga suheldud ning alustasin uurimist, kuidas serveri zone.ee keskkonda saaks panna. Kuna üks hetk tundus, et kõik liikmed on oma tööga täpselt nii kaugel, et võiks vahepeal development branchi merge-ida maini, siis nii tegingi. Midagi katki ei läinud, kõik läks hästi. :)
 
 Päev 10:
 
