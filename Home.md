@@ -159,6 +159,9 @@ Päev 14:
 
 #### [ROLAND]
 
+Nädal 1:
+
+
 Päev 1:
 Palju midagi ei toimunud, jagasime ülesandeid ning aitasin tiimikaaslasi tehniliste probleemidega. 
 
@@ -174,8 +177,15 @@ Lisasin mängude "Edit" ja "Delete" nupud/ ja ühendused. Lisasin veel mängu sa
 Päev 5:
 Aitasin arendada mitme meedia faili lisamist, kuid jäi veel poolikuks
 
+Nädal 2:
+
+
 Päev 6:
 Lisasime mitme sammu ja faili lisamise võimaluse, lisasin piltide/sammude vahetamise võimaluse ja parandasin loendurit
+
+Päev 7:
+Saime failide editimise korda, ehk saab muuta ja lisada küsimusi jne. Lõin algelised login ja register lehed, ning optimeerisin koodi, ehk siis lõin suured koodijupid laiali
+
 
 #### [ANETTE]
 
