@@ -314,6 +314,15 @@ Tänane päev algas sellest, et üritasin lahendama hakata viga, mis terve mäng
 
 Kokkuvõttes oli edukas päev, kuna sain mitu probleemi lahendatud. Siiski hakkas natuke muret tekitama tähtaja saabumine, kuna tööd veel jätkub. Õnneks on mängu üldises vaates põhilised probleemid lahendatud, kuid kardan, et tuleb veel ette ootamatusi.
 
+16.06
+
+* Mängu vaates slaiderite lõpuni korda tegemine.
+* Mängu vaates counteri ja noolte õigesse kohta panemine ja sellest tulenevate muudatuste tegemine.
+
+Täna oli suhteliselt mitmekülgne päev arenduses minu jaoks. Alguses sujus töö hästi, siis jäin natuke ühe asja juures toppama ning seejärel hakkas töö jälle kiiremini minema. Alustasin tööd slaiderite viimistlemisega, mis ei võtnud väga kaua aega, kuna vaja oli ainult muuta slaiderite laiust. Samuti liigutasin slaidereid natuke rohkem vasakule, kuna plaan on mängu infonuppude popupid vasakule panna. Seejärel hakkasin piltide counterit ja nooli õigesse kohta asetama. Alguses tundus, et sellega eriti probleeme ei teki, kuid kui tegema hakkasin, siis sain aru, et see pole nii lihtne. Pidin selle jaoks natuke uurima, et kuidas seda kõige paremini lahendada ja ka AI-lt nõu küsima. See pakkus mulle erinevaid võimalusi, millest ükski ei tundunud toimivat. Lõpuks sain teada, et asi võib olla selles, et kasutasin noolte jaoks teksti märke, mis div-i sees käitusid veidralt. Asendasin need piltidega, pärast mida läksid need õigesse kohta. Siis avastasin, et sülearvuti ekraanil muutus leht jälle keritavaks, mistõttu pidin sellega tegelema hakkama. Vaatasin isnpekteerimisega, mis liiga palju ruumi võtab ning leidsin, et infonuppude ümber on liigset ruumi. Selle vea sain üsna lihtsalt eemaldatud. Siis tegelesin veel natuke värvide jm kujundustega ning katsetasin ka klassi suurel ekraanil, kus kõik nägi normaalne välja. Pildi mängu vaade on nüüd peaaegu valmis, vaja vaid väikseid detaile muuta, kui selleks aega jätkub.
+
+Kokkuvõttes jäin päevaga rahule, kuna sain kriitilisemad asjad mängu vaates tehtud. Olen selle vaatega juba pikalt tegelenud, mis teeb selle valmis saamise väga rahuldavaks. Mulle ei meeldi vaid see, et olen pidanud rohkem AI-d kasutama, kuna minu teadmised ja kogemused ei võimaldaks veel sellise koodi peast kirjutamist ja selliste ideede peale tulemist. Kui meil oleks rohkem aega, toetuksin rohkem interneti materjalidele, kuna sedaviisi jääksid mul asjad paremini meelde ning see oleks ka üldiselt parem. Kuna ma ikkagi pean koodist aru saama ja ise muudatusi tegema, siis olen siiski palju õppinud.
+
 
 #### [TIIM]
 
@@ -422,6 +431,20 @@ Kokkuvõttes oli edukas päev, kuna sain mitu probleemi lahendatud. Siiski hakka
 **Märkimistvääriv sündmus:** Töö sujus hästi ning tavapäraselt, ei oska midagi eraldi välja tuua.
 
 **Homme paremini:** Hetkel ei oska selles osas midagi kirjutada. Töö sujub, suuri probleeme täna ei tekkinud.
+
+16.06
+
+* Jätkuvalt tegelesid kõik oma ülesannetega.
+
+**Tänaseks planeeritud:** Tempokamalt arendusega tegeleda, kuna tähtaeg hakkab saabuma. Tuleb läbi proovida kõik veebilehe interaktiivsed osad ning vastavad vead eemaldada.
+
+**Saime tehtud:** Igaüks lahendas oma ülesandeid. Samuti käisime üle kõik veebilehe interaktiivsed osad ning parandasime vead, mis selle käigus leidsime. Ka kujunduses oli vaja mõndasid asju muuta ja parandada. Sai tehtud ka sisselogimise ja registreerimise leheküljed (mitte täiesti valmis).  Ka mängu uuendamise funktsionaalsus sai tehtud. Mängu vaade (css) on peaaegu valmis, pildi oma täielikult, mille põhjal tuleb ka video ja heli omad teha. Mängu infonupud ja nooled on visuaalselt korrektsed. Scrum fail on uuendatud. Saime kõik vaated õigete mõõtmetega tehtud (reageeriv disain). Jõudsime palju edasi, mis on positiivne ning ka mõned vead said parandatud, mis on kriitiline.
+
+**Arutlused, otsused:** Rääkisime üle, kuidas samas failis erinevatel branchidel tegutseda ilma merge errorit tekitamata. Samuti rääkisime uuest oma töö pushimise viisist (mida enne seda tuleb teha). Arutasime, mis funktsionaalsusi ja detaile me esmajoones peaksime tegema ning mis võib tegemata jääda. Enamus arutlust oligi seoses muudatustega töötamises ning vigade parandustes ja ideede arutamises. Suhtlesime suhteliselt tihedalt täna.
+Märkimistvääriv sündmus: Ühe tiimi liikme päeva töö kustus ära mõne vale arvestuse tõttu.
+
+**Homme paremini:** Teha failidest tagavarasid rohkem, kui on oht, et muudatused võivad kaduda.
+
 
 
 ### 2. nädal - 
