@@ -172,7 +172,7 @@ Päev 3:
 Arendasin helile reverbi/kaja lisamise võimaluse ja videole video kiiremaks panemise ja reverse võimaluse. Video tagurpidi panemine oli jälle keerulisem kui oodatud, kuna ei saanud jällegi panna -1 kiirus. Tänane õppetund oli, et videoga on ka keeruline tegeleda, kuid sain uusi teadmisi video töötlemise kohta.
 
 Päev 4:
-Lisasin mängude "Edit" ja "Delete" nupud/ ja ühendused. Lisasin veel mängu sammude loenduri. Kerged ühendused BE mis uuendab andmeid FE. Tänasest päevast õppisin Reacti kohta, ning arendasin teadmisi FE ja BE ühenduste kohta.
+Lisasin mängude "Edit" ja "Delete" nupud/ ja ühendused. Lisasin veel mängu sammude loenduri. Kerged ühendused BE mis uuendab andmeid FE. Avastasin, et tüdrukute React ja JavaScript teadmised on madalamad kui arvasin (ei ütle seda pahaga ega solvavalt, tuli lihtsalt üllatusena), ehk siis kui probleemid tekkisid, siis olin valmis aitama. Tänasest päevast õppisin Reacti kohta, ning arendasin teadmisi FE ja BE ühenduste kohta.
 
 Päev 5:
 Aitasin arendada mitme meedia faili lisamist, kuid jäi veel poolikuks. Kahjuks ei saanud kooli minna, kuna tervis ei soosinud, ning kirjutasin koodi kodust. Täna õppisin json-i töötlemisest ja struktrureerimisest
