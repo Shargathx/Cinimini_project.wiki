@@ -147,7 +147,7 @@ Päev 8 (15.06): Peamine saavutus see päev oli hetk, kus ma koos Jaagup Kippari
 
 Päev 9 (16.06): PATCH-meetodi täielik tööle saamine, omajagu AI-lt abi saades, kuna tegemist oli osaliselt võõra teemaga (see läks vahepeal korra katki, kuid kiiresti parandasin ära). Samuti sain kliendiga suheldud ning alustasin uurimist, kuidas serveri zone.ee keskkonda saaks panna. Kuna üks hetk tundus, et kõik liikmed on oma tööga täpselt nii kaugel, et võiks vahepeal development branchi merge-ida maini, siis nii tegingi. Midagi katki ei läinud, kõik läks hästi. :) Serveri ülespanek võttis aega, kuid vähemalt pilves on ta nüüd olemas. Databaasiga on teised lood, millegipärast ei loo hetkel automaatselt õigeid tabeleid, pean homme edasi vaatama.
 
-Päev 10:
+Päev 10 (17.06): Peamiselt pingutasin serveri tööle saamise nimel, kuid seal oli liiga palju probleeme ja teadmatust, et üksi teha. Palusin Taneli appi, saime enam-vähem selgusele, et mis edasised sammud olema peaksid. Päev kulges muidu pigem sujuvalt, tiimi näol on pisut näha ka väsimuse märke (ka mul endal). Kuna funktsionaalsuste poolest on kõik vajalik olemas, siis tegelesime pigem koodi puhastamisega. 
 
 Päev 11:
 
