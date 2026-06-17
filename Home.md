@@ -163,31 +163,31 @@ Nädal 1:
 
 
 Päev 1:
-Palju midagi ei toimunud, jagasime ülesandeid ning aitasin tiimikaaslasi tehniliste probleemidega. Sain uuesti tutavaks meie "Minikino" rakendusega, kuna ei olnud sellega palju viimaste nädalate jooksul tegelenud. Suurema osa oma koodist kirjutan kodus lauauarvutis, kuid praeguse praktika jaoks pidin ma laptopi ka korda sättima, mis võttis natuke aega. Täna eriti mingisugust õppetundi ei olnud
+Palju midagi ei toimunud, jagasime ülesandeid ning aitasin tiimikaaslasi tehniliste probleemidega. Sain uuesti tutavaks meie "Minikino" rakendusega, kuna ei olnud sellega palju viimaste nädalate jooksul tegelenud. Suurema osa oma koodist kirjutan kodus lauauarvutis, kuid praeguse praktika jaoks pidin ma laptopi ka korda sättima, mis võttis natuke aega. Homme peaks hakkama tegelikult arendamisele fokuseerima. Täna eriti mingisugust õppetundi ei olnud
 
 Päev 2:
-Aitasin tehniliste probleemidega, ning arendasin mÄngule süsteemi mis näitab korrektseid funktsioone mängu puhul, ning arendasin heli mängule tagurpidi mängimise. Osutus keerulisemaks kui oli eelenvalt arvatud, kuna ei saanud lihtsalt kiirust panna -1 ja tagurpidi, vaid heli jaoks oli vaja kasutada "web audio api"-d millega oli võimalik heli tagurpidi panna. Tänane õppetund oli, et ole kindel et repo oleks alati uuendatud, ja et heli failidega töötamine ja nende töötlemine on kordades keerulisem kui varasemalt arvasin, kuid sain "web audio api" kohta uusi teadmisi.
+Aitasin tehniliste probleemidega, ning arendasin mÄngule süsteemi mis näitab korrektseid funktsioone mängu puhul, ning arendasin heli mängule tagurpidi mängimise. Osutus keerulisemaks kui oli eelenvalt arvatud, kuna ei saanud lihtsalt kiirust panna -1 ja tagurpidi, vaid heli jaoks oli vaja kasutada "web audio api"-d millega oli võimalik heli tagurpidi panna. Meeskonna liikmed on väga sõbralikud ja abivalmis. Täna tegelesin heli töötlemisega, homme hakkan video töötlemise kohta uurima. Tänane õppetund oli, et ole kindel et repo oleks alati uuendatud, ja et heli failidega töötamine ja nende töötlemine on kordades keerulisem kui varasemalt arvasin, kuid sain "web audio api" kohta uusi teadmisi.
 
 Päev 3:
-Arendasin helile reverbi/kaja lisamise võimaluse ja videole video kiiremaks panemise ja reverse võimaluse. Video tagurpidi panemine oli jälle keerulisem kui oodatud, kuna ei saanud jällegi panna -1 kiirus. Tänane õppetund oli, et videoga on ka keeruline tegeleda, kuid sain uusi teadmisi video töötlemise kohta.
+Arendasin helile reverbi/kaja lisamise võimaluse ja videole video kiiremaks panemise ja reverse võimaluse. Video tagurpidi panemine oli jälle keerulisem kui oodatud, kuna ei saanud jällegi panna -1 kiirus. Praegu on video, pildi ja heli asjad korras, ei oska öelda millega homme tegelema hakkan. Tänane õppetund oli, et videoga on ka keeruline tegeleda, kuid sain uusi teadmisi video töötlemise kohta.
 
 Päev 4:
-Lisasin mängude "Edit" ja "Delete" nupud/ ja ühendused. Lisasin veel mängu sammude loenduri. Kerged ühendused BE mis uuendab andmeid FE. Avastasin, et tüdrukute React ja JavaScript teadmised on madalamad kui arvasin (ei ütle seda pahaga ega solvavalt, tuli lihtsalt üllatusena), ehk siis kui probleemid tekkisid, siis olin valmis aitama. Tänasest päevast õppisin Reacti kohta, ning arendasin teadmisi FE ja BE ühenduste kohta.
+Lisasin mängude "Edit" ja "Delete" nupud/ ja ühendused. Lisasin veel mängu sammude loenduri. Kerged ühendused BE mis uuendab andmeid FE. Avastasin, et tüdrukute React ja JavaScript teadmised on madalamad kui arvasin (ei ütle seda pahaga ega solvavalt, tuli lihtsalt üllatusena), ehk siis kui probleemid tekkisid, siis olin valmis aitama. Täna vaikselt alustasin mitme meedia faili lismisega, ning homme jätkan. Tänasest päevast õppisin Reacti kohta, ning arendasin teadmisi FE ja BE ühenduste kohta.
 
 Päev 5:
-Aitasin arendada mitme meedia faili lisamist, kuid jäi veel poolikuks. Kahjuks ei saanud kooli minna, kuna tervis ei soosinud, ning kirjutasin koodi kodust. Täna õppisin json-i töötlemisest ja struktrureerimisest
+Aitasin arendada mitme meedia faili lisamist, kuid jäi veel poolikuks. Kahjuks ei saanud kooli minna, kuna tervis ei soosinud, ning kirjutasin koodi kodust. Homme on laupäev, kuid olen valmis ka homme koodi kirjutama. Täna õppisin json-i töötlemisest ja struktrureerimisest
 
 Nädal 2:
 
 
-Päev 6:
-Lisasime mitme sammu ja faili lisamise võimaluse, lisasin piltide/sammude vahetamise võimaluse ja parandasin loendurit. Täna õppisin formdata ja jsoni satmisest backendi
-
 Päev 7:
-Saime failide editimise/muutmise korda, ehk saab muuta ja lisada küsimusi jne. Lõin algelised login ja register lehed, ning optimeerisin koodi, ehk siis lõin suured koodijupid laiali. Täna õppisin kuidas refaktoreerida koodi nii, et see oleks paremini organiseeritud AI abiga ;)
+Lisasime mitme sammu ja faili lisamise võimaluse, lisasin piltide/sammude vahetamise võimaluse ja parandasin loendurit. Martiniga jäime login ja registerist rääkima, ning homme võtan selle enda ülesandeks. Täna õppisin formdata ja jsoni satmisest backendi
 
 Päev 8:
-Lisasin mängudele hard ja soft deleteid, ehk siis kas kustudada mäng täielikult, või siis see lihtsalt peitu panna. Kirjutasin video ja heli mängude funktsioonid lahku, et neid oleks parem leheküljel sättida. Täna sain veel teadmisi refaktoreerimise kohta.
+Saime failide editimise/muutmise korda, ehk saab muuta ja lisada küsimusi jne. Lõin algelised login ja register lehed, ning optimeerisin koodi, ehk siis lõin suured koodijupid laiali. Täna sain üsna palju tehtud, ning projekt peaaegu valmis, ei oska õelda mida homme ootab. Täna õppisin kuidas refaktoreerida koodi nii, et see oleks paremini organiseeritud AI abiga ;)
+
+Päev 9:
+Lisasin mängudele hard ja soft deleteid, ehk siis kas kustudada mäng täielikult, või siis see lihtsalt peitu panna. Kirjutasin video ja heli mängude funktsioonid lahku, et neid oleks parem leheküljel sättida. Homme on viimane arendamise päeav, usun et tegeleme rohkem koodi "clean up"-iga, kui uute teenuste arendamisega. Täna sain veel teadmisi refaktoreerimise kohta.
 
 
 #### [ANETTE]
