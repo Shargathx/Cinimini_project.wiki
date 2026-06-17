@@ -189,6 +189,9 @@ Saime failide editimise/muutmise korda, ehk saab muuta ja lisada küsimusi jne. 
 Päev 9:
 Lisasin mängudele hard ja soft deleteid, ehk siis kas kustudada mäng täielikult, või siis see lihtsalt peitu panna. Kirjutasin video ja heli mängude funktsioonid lahku, et neid oleks parem leheküljel sättida. Homme on viimane arendamise päeav, usun et tegeleme rohkem koodi "clean up"-iga, kui uute teenuste arendamisega. Täna sain veel teadmisi refaktoreerimise kohta.
 
+Praktika kokkuvõte:
+Kokkuvõtvalt oli suvepraktika meeldiv, kuna olin tiimis toredate inimestega ning projekt mida ehitasime pakkus mulle huvi. Kõige olulisem sündmus minu jaoks oli video ja heli süsteemide tööle saamine. Tegu oli uue ja võõra teemaga, ning nende funktsioonide tööle saamine tuli mulle ka üllatusena. Et need tööle saada kasutasin "research"-i jaoks Stackoverflowd ja abilisena AI-d, et näha et mida tema pakub. Suvepraktikal õppisin: kuidas AI-d kasutada abilisena koodi kirjutamise, õppisin uusi nippe ja trikke Reactis ja JavaScriptis ning arendasin suuresti enda backend teadmisi. Usun, et terve suvepraktika tuli mulle suureks kasuks nii teadmiste kui ka oskuste parendamiseks.
+
 
 #### [ANETTE]
 
