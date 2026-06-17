@@ -163,28 +163,31 @@ Nädal 1:
 
 
 Päev 1:
-Palju midagi ei toimunud, jagasime ülesandeid ning aitasin tiimikaaslasi tehniliste probleemidega. 
+Palju midagi ei toimunud, jagasime ülesandeid ning aitasin tiimikaaslasi tehniliste probleemidega. Sain uuesti tutavaks meie "Minikino" rakendusega, kuna ei olnud sellega palju viimaste nädalate jooksul tegelenud. Suurema osa oma koodist kirjutan kodus lauauarvutis, kuid praeguse praktika jaoks pidin ma laptopi ka korda sättima, mis võttis natuke aega
 
 Päev 2:
-Aitasin tehniliste probleemidega, ning arendasin mÄngule süsteemi mis näitab korrektseid funktsioone mängu puhul, ning arendasin heli mängule tagurpidi mängimise
+Aitasin tehniliste probleemidega, ning arendasin mÄngule süsteemi mis näitab korrektseid funktsioone mängu puhul, ning arendasin heli mängule tagurpidi mängimise. Osutus keerulisemaks kui oli eelenvalt arvatud, kuna ei saanud lihtsalt kiirust panna -1 ja tagurpidi, vaid heli jaoks oli vaja kasutada "web audio api"-d millega oli võimalik heli tagurpidi panna
 
 Päev 3:
-Arendasin helile reverbi lisamise võimaluse ja videole video kiiremaks panemise ja reverse võimaluse.
+Arendasin helile reverbi/kaja lisamise võimaluse ja videole video kiiremaks panemise ja reverse võimaluse. Video tagurpidi panemine oli jälle keerulisem kui oodatud, kuna ei saanud jällegi panna -1 kiirus
 
 Päev 4:
-Lisasin mängude "Edit" ja "Delete" nupud/ ja ühendused. Lisasin veel mängu sammude loenduri
+Lisasin mängude "Edit" ja "Delete" nupud/ ja ühendused. Lisasin veel mängu sammude loenduri. Kerged ühendused BE mis uuendab andmeid FE
 
 Päev 5:
-Aitasin arendada mitme meedia faili lisamist, kuid jäi veel poolikuks
+Aitasin arendada mitme meedia faili lisamist, kuid jäi veel poolikuks. Kahjuks ei saanud kooli minna, kuna tervis ei soosinud, ning kirjutasin koodi kodust.
 
 Nädal 2:
 
 
 Päev 6:
-Lisasime mitme sammu ja faili lisamise võimaluse, lisasin piltide/sammude vahetamise võimaluse ja parandasin loendurit
+Lisasime mitme sammu ja faili lisamise võimaluse, lisasin piltide/sammude vahetamise võimaluse ja parandasin loendurit.
 
 Päev 7:
-Saime failide editimise korda, ehk saab muuta ja lisada küsimusi jne. Lõin algelised login ja register lehed, ning optimeerisin koodi, ehk siis lõin suured koodijupid laiali
+Saime failide editimise/muutmise korda, ehk saab muuta ja lisada küsimusi jne. Lõin algelised login ja register lehed, ning optimeerisin koodi, ehk siis lõin suured koodijupid laiali
+
+Päev 8:
+Lisasin mängudele hard ja soft deleteid, ehk siis kas kustudada mäng täielikult, või siis see lihtsalt peitu panna. Kirjutasin video ja heli mängude funktsioonid lahku, et neid oleks parem leheküljel sättida
 
 
 #### [ANETTE]
