@@ -461,6 +461,19 @@ Märkimistvääriv sündmus: Ühe tiimi liikme päeva töö kustus ära mõne va
 
 **Homme paremini:** Teha failidest tagavarasid rohkem, kui on oht, et muudatused võivad kaduda.
 
+17.06
+
+* Oma ülesannete lahendamine, tiimi liikmetega mõne probleemi üle arutamine.
+
+**Tänaseks planeeritud:** Teha nii palju täna ära, kui jõuame, et viimane päev jääks viimistluseks. 
+
+**Saime tehtud:** Esitluse põhja saime valmis. Alustasime ka README faili täitmist. Arenduses saime backendi probleemidega tegeletud, Frontendis ka lisasime mõned funktsionaalsused juurde (nt inactive games) ning tegelesime ka kujundusega. Backend ja Frontend ongi meil nüüd peaaegu valmis, vaja veel mõndade väiksemate probleemidega tegeleda. Leidsime ka paar erinevust erinevate kategooriate mängude koodi struktuurist, mis tuleb homme lahendada, et saaks ka video ja heli mängu lõpuni kujundada. Sellega seoses tegime ka osade liikmete vahel õhtul veebi teel koosoleku. Saime täna jällegi päris palju edasi ning õnneks väga suuri probleeme ette ei tulnud. Tööd küll takistas aga see koodi struktuuri erinevus, mistõttu pidime oma päevaplaani natuke ümber tegema.
+
+**Arutlused, otsused:** Peamised arutlused seisnesid selles, mis meil homme veel vaja teha on ning kuidas me oma esitlust teeme. Samuti tuli suurem arutlus teha koodi struktuuri erinevuse osas. Alguses ei suutnud me üksteisele päris täpselt oma ideed edastada, kuid lõpuks saime sellega edukalt hakkama.
+
+**Märkimistvääriv sündmus:** Leidsime, et video, pildi ja heli koodi struktuurid on natuke erinevad, mis tekitasid probleeme kujunduse tegemisega. Pidime seetõttu asju natuke ümber tegema.
+
+**Homme paremini:** Võib-olla mitte just “homme” paremini, kuid üleüldiselt tuleks natuke üldisemalt koodiga tutvuda enne, kui mingi osaga tegelema hakata, et tekiks ülevaade, tänu millel oleks potentsiaalselt võimalik mõndasid vigu vältida.
 
 
 ### 2. nädal - 
