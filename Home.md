@@ -456,6 +456,8 @@ Täna oli suhteliselt mitmekesine päev, kuna ühelt küljelt sain valmis asjad,
 
 **Saime tehtud:** Igaüks lahendas oma ülesandeid. Samuti käisime üle kõik veebilehe interaktiivsed osad ning parandasime vead, mis selle käigus leidsime. Ka kujunduses oli vaja mõndasid asju muuta ja parandada. Sai tehtud ka sisselogimise ja registreerimise leheküljed (mitte täiesti valmis).  Ka mängu uuendamise funktsionaalsus sai tehtud. Mängu vaade (css) on peaaegu valmis, pildi oma täielikult, mille põhjal tuleb ka video ja heli omad teha. Mängu infonupud ja nooled on visuaalselt korrektsed. Scrum fail on uuendatud. Saime kõik vaated õigete mõõtmetega tehtud (reageeriv disain). Jõudsime palju edasi, mis on positiivne ning ka mõned vead said parandatud, mis on kriitiline.
 
+Kliendiga suhtlus: Saime ka täna kliendiga ühendust. Varem polnud veel saanud, kuna tekkis väikeseid probleeme kirjade saatmise ja kättesaamisega. Kliendiga on asjad läbi räägitud ning korras.
+
 **Arutlused, otsused:** Rääkisime üle, kuidas samas failis erinevatel branchidel tegutseda ilma merge errorit tekitamata. Samuti rääkisime uuest oma töö pushimise viisist (mida enne seda tuleb teha). Arutasime, mis funktsionaalsusi ja detaile me esmajoones peaksime tegema ning mis võib tegemata jääda. Enamus arutlust oligi seoses muudatustega töötamises ning vigade parandustes ja ideede arutamises. Suhtlesime suhteliselt tihedalt täna.
 Märkimistvääriv sündmus: Ühe tiimi liikme päeva töö kustus ära mõne vale arvestuse tõttu.
 
