@@ -327,6 +327,18 @@ Täna oli suhteliselt mitmekülgne päev arenduses minu jaoks. Alguses sujus tö
 
 Kokkuvõttes jäin päevaga rahule, kuna sain kriitilisemad asjad mängu vaates tehtud. Olen selle vaatega juba pikalt tegelenud, mis teeb selle valmis saamise väga rahuldavaks. Mulle ei meeldi vaid see, et olen pidanud rohkem AI-d kasutama, kuna minu teadmised ja kogemused ei võimaldaks veel sellise koodi peast kirjutamist ja selliste ideede peale tulemist. Kui meil oleks rohkem aega, toetuksin rohkem interneti materjalidele, kuna sedaviisi jääksid mul asjad paremini meelde ning see oleks ka üldiselt parem. Kuna ma ikkagi pean koodist aru saama ja ise muudatusi tegema, siis olen siiski palju õppinud.
 
+17.06
+
+* Täisekraani (fullscreen) võimalus uuesti lisamine.
+* Slaiderite viimistlemine.
+* Mängu vaate viimistle.
+* Koos Anettega avalehe logo ümber tegemine.
+* Koos Õnnega video mängu struktuuri mõistmine ning vigade otsimine.
+
+Põhiliselt tegelesin täna pildi täisekraani funktsiooni uuesti lisamisega. Varasemalt oli see meil olemas, kuid mingi hetk kadus see meil veebilehel ära. Kõigepealt leidsin üles, et fail, kust see imporditud oli, oli millegipärast välja kommenteeritud. Küsisin igaks juhuks Martinilt üle, kas võin selle tagasi kommenteerida. Seejärel hakkasin seda css-ga kujundama, et see normaalne välja näeb. Kõigepealt muutsin täisekraani käivitamise nupu normaalseks, mis võttis alguses natuke aega mõne vea pärast css-s ja html-s. Pärast seda hakkasin kujundama täisekraani vaadet. Sellega suuri takistusi ette ei tulnud, natuke pidin uurima, kuidas mõnda asja lahendada, ning küsisin nõu ka Anettelt ja Õnnelt visuaalse poole pealt. Vahepeal tegelesime Anettega Adobe Illustratoris logo kujunduse täiendamisega, kuna pärast ühist otsust pidime seda natuke muutma. Pärast seda hakkasime Õnnega video mängu vaate korda tegemisega pihta. Mõistsime, et seal on asjad teistmoodi, kui pildimängus, mis teeb meie praeguse kujunduse veidi katki. Kontsulteerisime sellest ka teistega. Hiljem sain lõplikult valmis ka pildi täisekraani vaate.
+
+Täna oli suhteliselt mitmekesine päev, kuna ühelt küljelt sain valmis asjad, mida olin planeerinud. Stressi tekitas ebakõla leidmine erinevate kategooriate mängudes, kuna see tähendas, et võimalik on, et pean terve mängu vaate loogika ümber tegema. Õnneks on tiimiga meil hea koostöö, seega ei ole tekkinud vastumeelsust kellegagi kontsulteerida või tunnet, et pean üksinda hakkama saama. Hea meel on nende asjade üle, mis valmis sain ning tunnen, et oskan nüüd kiiremini vigu üles leida ja ideid parandamiseks välja mõelda.
+
 
 #### [TIIM]
 
