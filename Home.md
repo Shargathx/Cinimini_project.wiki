@@ -346,6 +346,9 @@ Põhiliselt tegelesin täna pildi täisekraani funktsiooni uuesti lisamisega. Va
 
 Täna oli suhteliselt mitmekesine päev, kuna ühelt küljelt sain valmis asjad, mida olin planeerinud. Stressi tekitas ebakõla leidmine erinevate kategooriate mängudes, kuna see tähendas, et võimalik on, et pean terve mängu vaate loogika ümber tegema. Õnneks on tiimiga meil hea koostöö, seega ei ole tekkinud vastumeelsust kellegagi kontsulteerida või tunnet, et pean üksinda hakkama saama. Hea meel on nende asjade üle, mis valmis sain ning tunnen, et oskan nüüd kiiremini vigu üles leida ja ideid parandamiseks välja mõelda.
 
+**Kokkuvõte**
+
+Üldiselt oli suvepraktika hea ja positiivne kogemus. Ausalt öeldes ei oodanud, et see meeldiks mulle nii, nagu see tegelikult meeldis. Arvan, et minu jaoks oli vaatamata ootusele kõige meeldivam osa meeskonnatöö, just suvepraktika ajal. Tavaliselt mulle meeskonnatöö eriti ei meeldi, kuid terve semester koos töötada millegi kallal andis mulle kogemuse, mida mul varem polnud olnud. Kõik meeskonnaliikmed on väga toredad ja saime koos hästi hakkama. Seega üks asi, mida suvepraktika vältel eelkõige õppisin ongi meeskonnaga suhtlemine ning oma arvamuste selge väljendamine. Samuti õppisin endas koodi kirjutamisel kindlamalt tundma ning mitte karta uusi asju katsetada. Kindlasti sain juurde palju uusi teadmisi eelkõige css-i alal, ka Reacti koodi oskan lugeda ning enam-vähem aru saada ning oskan interneti materjale ja AI-d abilistena paremini, kuid viimast võimalikult minimaalselt, kasutada.
 
 #### [TIIM]
 
