@@ -150,7 +150,7 @@ Päev 9 (16.06): PATCH-meetodi täielik tööle saamine, omajagu AI-lt abi saade
 
 Päev 10 (17.06): Peamiselt pingutasin serveri tööle saamise nimel, kuid seal oli liiga palju probleeme ja teadmatust, et üksi teha. Palusin Taneli appi, saime enam-vähem selgusele, et mis edasised sammud olema peaksid. Päev kulges muidu pigem sujuvalt, tiimi näol on pisut näha ka väsimuse märke (ka mul endal). Kuna funktsionaalsuste poolest on kõik vajalik olemas, siis tegelesime pigem koodi puhastamisega. 
 
-Päev 11:
+Päev 11 (18:06): Täna plaanisin keskenduda serveri tööle saamisele ning koodi üldisele puhastamisele ja dokumentide ning päeviku viimistlusele. Eesmärk välja anda lõplik ja stabiilne versioon, mida serveris demoda.
 
 Päev 12:
 
