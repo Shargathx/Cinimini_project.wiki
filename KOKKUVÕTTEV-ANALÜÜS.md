@@ -4,4 +4,5 @@ jaotamine? Milline on kogemus kliendiga suhtlemisest? Mida teeksid järgmisel ko
 teisiti? Muuhulgas vasta analüüsis ka küsimustele:
 Millised olid kolm peamist tegevust või asjaolu, mis kõige enam mõjutasid meeskonna
 suutlikkust positiivses suunas? Kirjelda täpsemalt.
-Millised olid kolm peamist tegevust või asjaolu, mis kõig
+Millised olid kolm peamist tegevust või asjaolu, mis kõige enam mõjutasid meeskonna
+suutlikkust negatiivses suunas? Kirjelda täpsemalt.
