@@ -237,6 +237,32 @@ Vahepeal testisin ka klassi ekraanil suuruseid ning muresid oli jaluse ja päise
 Otsustasin lõpuks, et “TUTVU KATEGOORIATEGA” popupi teha scrollitavaks, et saaks fonti suuremaks teha. Scrollitavus jääb küll ainult väiksemate ekraanide puhul algatuseks, kui soovime suurtel ekraanidel teha viimistluse ajal fonte suuremaks tuleb see ka suuremal ekraanil. Scrollbariga oli üsna palju probleeme, kuna pidi selle jaoks veel lisa konteineri tegema, sest vajasin, et scrollbar ei oleks liiga pikk, mille korral ta läks popupi sulgemise nupu peale. 
 Selle korda saamisega oli päris palju probleeme, kuna tekst tahtis liikuda valele kohale. Lõpuks võtsin kasutusele sisse ehitatud scrollbari kujunduse muutmise otse, et saaksin selle lühemaks teha.
 
+15.06 - 
+* Parandused jaluse, päise ja main konteineri asetuses
+* Parandused mängude nimekirjas
+* Sisu keskele asetamine erinevatel lehtedel
+
+Panin paika vh-ga jaluse ja päise suurused ning lasen kalkuleerida selle põhjal main konterineri suuruse, et oleks lihtne erinevaid elemente main konteineri keskele asetada ilma marginite jms. 
+Selle tõttu läks katki mängude nimekirjas kaartide sisene asetus ning proovisin erinevat pidi seda uuesti paika panna, et vähendada fikseeritud suuruste kasutamist. Peale pikka proovimist ja grupiga arutlemist saime selle korda.
+
+16.06 - 
+* DELETE ja EDIT nupud mängude lehel
+* Revertis kadunud muutuste uuesti tegemine
+* Mängude lehele oli tehtud EDIT ja DELETE nupud, millele tegin algse asetuse mängu kaardi alla ja tegin ka algse kujunduse, mis läheb ilmselt muutmisele viimsitluses.
+
+Eile tegelesin globaalse ülesehitusega, et saaks määrata main konteinerile õige kõrguse ja lasta elementidel asetuda selle kõrguse põhjal konteineri keskele. Kahjuks tekkis meil nüüd uue development branchi tulekuga segadus ning minu tehtud muudatustega branch läks kogemata main branchile, oli grupijuhil vaja see revertida ning alguses ei pannud tähele aga minu muudatused polnudki kunagi develoment branchile jõudnud. Pidin Githubis oma commiti leida ja sealt käsitsi üle tooma muutused, mis olin teinud. Selle tegemisel tekkis ka tõrge, sest töötasin vahepeal development branchil ja kustustasin oma branchil commiti tegemata development branchil lokaalsed muudatused ära ning pidin uuesti alustama. Development branchi tulekuga oli natuke raske harjuda.
+
+17.06 - 
+* Login ja registreerimise lehe kujundus
+* Logo ümber tegemine 
+* Proov teha päis gridiga, mis ei õnnestunud
+* Mängu sisesed side-popupid ja nende tekstide vormistus
+
+Lasin sisse logimise lehe algse kujunduse ja ülesehituse luua tehisintellektil ning siis hakkasin seda meie stiili ümber tegema. See oli üpriski kiire töö ning login lehe CSS sain tuua üle ka registeerimislehe CSS-i, et stiil oleks ühtlane ja tööd lihtsustada. 
+Mul tuli ka meelde, et vahepeal kevadel oli Caroline teinud logost uue versiooni ning arutasime grupiga kumma jätame. Lõpuks otsustasime, et hea oleks jätta vana logo font aga logo võiks olla rohkem kaardus nagu on uus logo. Selle ümber tegemine oli päris keeruline, sest isegi minu loodud logo Photoshopi failis pole leida, mis fondiga tegu on. Arvatavasti on see imporditud kuskilt. Lõpuks saime minu logo fsili ümber teha ja selle avalehele panna.
+Päeva lõpus proovisin ka teha headeri nupude asetused gridiga aga see osutus keerulisemaks kui arvata oskasin, sest kõik nupud on ühes jsx ja css failis. Jsx failis aga pannakse paika, mis lehtedel igat nuppu näidatakse. Gridi kasutamiseks peaks hakkama ikkagi erinevaid headeri div-e või lausa faile tegema. Grupijuhile aga meeldis paigutus, kus kõik nupud on headeri keskel, võrdsete vahedega.
+Õhtul tegin valmis mängu vaatesse paremale küljele tekkiva popupi. See erineab meie prototüübi popupist aga kuna mängu vaates on paremal pool piisavalt ruumi, saab popupi panna main konteineri suuruseks paremale äärde. Popupis olev tekst muutub keritavaks kui see on liiga pikk, mis lahendab probleemi, et popup ei hakka suurenema suvalisesse kohta. Sellise lahendusega saab ka jätta popupi lahti samal ajal kui vaadatakse ja muudetakse meediafaili, mis kindlasti lihtsustab õpetaja tööd. Prototüübis avanesid popupid meediafaili peale. 
+
 
 #### [ÕNNE]
 
