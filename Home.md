@@ -341,6 +341,8 @@ Tegelesin jätkuvalt mängu vaate stiili tegemisega. Seekord vaatasin seda läbi
 
 Üldiselt oli õnnestunud päev, kuna sain mõned olulised probleemid lahendatud. Samas oli stressirohke asjaolu, et pealtnäha lihtsatele vigadele läks oodatust kauem aega. Õnneks sain nende kohtade pealt jälle targemaks ning oskan neid edaspidi kiiremini lahendada.
 
+**2.nädal**
+
 15.06
 
 * Mängu vaates mängu nime ja kirjelduse probleemi lahendamine.
@@ -374,7 +376,7 @@ Täna oli suhteliselt mitmekesine päev, kuna ühelt küljelt sain valmis asjad,
 
 **Kokkuvõte**
 
-Üldiselt oli suvepraktika hea ja positiivne kogemus. Ausalt öeldes ei oodanud, et see meeldiks mulle nii, nagu see tegelikult meeldis. Arvan, et minu jaoks oli vaatamata ootusele kõige meeldivam osa meeskonnatöö, just suvepraktika ajal. Tavaliselt mulle meeskonnatöö eriti ei meeldi, kuid terve semester koos töötada millegi kallal andis mulle kogemuse, mida mul varem polnud olnud. Kõik meeskonnaliikmed on väga toredad ja saime koos hästi hakkama. Seega üks asi, mida suvepraktika vältel eelkõige õppisin ongi meeskonnaga suhtlemine ning oma arvamuste selge väljendamine. Samuti õppisin endas koodi kirjutamisel kindlamalt tundma ning mitte karta uusi asju katsetada. Kindlasti sain juurde palju uusi teadmisi eelkõige css-i alal, ka Reacti koodi oskan lugeda ning enam-vähem aru saada ning oskan interneti materjale ja AI-d abilistena paremini, kuid viimast võimalikult minimaalselt, kasutada.
+Üldiselt oli suvepraktika hea ja positiivne kogemus. Ausalt öeldes ei oodanud, et see meeldiks mulle nii, nagu see meeldis tegelikult. Arvan, et minu jaoks oli vaatamata ootusele kõige meeldivam osa meeskonnatöö, just suvepraktika ajal. Tavaliselt mulle meeskonnatöö eriti ei meeldi, kuid terve semester koos töötada millegi kallal andis mulle kogemuse, mida mul varem polnud olnud. Kõik meeskonnaliikmed on väga toredad ja saime koos hästi hakkama. Seega üks asi, mida suvepraktika vältel eelkõige õppisin ongi meeskonnaga suhtlemine ning oma arvamuste selge väljendamine. Arenduse koha pealt tekitas mulle head meelt lõpuks mängu vaate korda saamine, kuna seal tuli palju üllatusi ette, kuid lõpptulemus mulle väga meeldis ning jäin rahule. Kõige rohkem takistusi tekkiski disaini reageerivaks muutmine, kuna ma pole seda nii põhjalikult varem katsetanud ja ma ei osanud aravata, kui palju ootamatusi seal ette võib tulla. Samuti õppisin endas koodi kirjutamisel kindlamalt tundma ning mitte karta uusi asju katsetada. Kindlasti sain juurde palju uusi teadmisi eelkõige css-i alal, ka Reacti koodi oskan lugeda ning enam-vähem aru saada ning oskan interneti materjale ja AI-d abilistena paremini, kuid viimast võimalikult minimaalselt, kasutada.
 
 #### [TIIM]
 
@@ -468,6 +470,8 @@ Täna oli suhteliselt mitmekesine päev, kuna ühelt küljelt sain valmis asjad,
 
 **Järgmine nädal paremini:** Üldiselt on siiamaani kõik hästi sujunud. Peaksime võib-olla rohkem vaatama, et mis asju me jõuame ära teha selle aja jooksul, mis meil jäänud on ning mida ei jõua.
 
+**2. nädal**
+
 15.06
 
 * Kõik oma ülesannetega tegelemine.
@@ -513,10 +517,3 @@ Märkimistvääriv sündmus: Ühe tiimi liikme päeva töö kustus ära mõne va
 
 **Homme paremini:** Võib-olla mitte just “homme” paremini, kuid üleüldiselt tuleks natuke üldisemalt koodiga tutvuda enne, kui mingi osaga tegelema hakata, et tekiks ülevaade, tänu millel oleks potentsiaalselt võimalik mõndasid vigu vältida.
 
-
-### 2. nädal - 
-[MARTIN]
-[ROLAND]
-[ANETTE]
-[ÕNNE]
-[CAROLINA]
