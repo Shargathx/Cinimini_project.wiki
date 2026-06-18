@@ -124,8 +124,6 @@ Igapäevane päeviku sissekanne ei või sisaldada vaid tõdemusi stiilis: "Täna
 NB! Personaalsete postituste sisuks ei ole meeskonna üldine tegevus ("Me tegime ..."). 
 
 
-### 1. nädal - 
-
 #### [MARTIN]
 Päev 1 (08.06): Tegelesin peamiselt meeskonnaliikme arvuti kallal, et projekt tööle saada. Tõrge oli piisavalt keeruline, et selleks kulus ca 3h, põhjalikuks arenduseks peale seda enam aega põhimõtteliselt polnud. Töötasin ka hiljem backendi kallal ja uuendasin andmebaasi, et projekt vastaks kliendi ootustele.
 
