@@ -102,9 +102,10 @@ Eelmisel nädalal plaanitu sai kõik tehtud, ilma suuremate takistusteta. Kodut�
 * Interaktsioonidisaini praktikas rääkisime HiFi prototüübi testimisest. Praktika jooksul saime peaaegu valmis küsimustiku, mida kasutame testimise jaoks. Natuke tekkis segadust küsimustiku koostamisel küsimuste sõnastusega, kuid saime sellele vastuse. Saame nüüd hakata järgmise nädala jooksul HiFi prototüüpi testima. Meeskonnatöö sujus hästi ning erilisi probleeme ei tekkinud.
 * Hakkasime ka valmistuma Infosüsteemide ning tarkvaraarenduse esitluse jaoks. Natuke oli meil raskusi sellega, et palju ülesandeid oli vaja parandada ning väikseid detaile lisada. Proovisime palju üksteisele ülesandeid ära jaotada, kuigi see toimus ka loomulikult, sest kõigil oli pidevalt tegevust. Aitasime ka üksteist, kui tekkis probleeme.
 
-[MARTIN] [ROLAND] [ANETTE] [ÕNNE] [CAROLINA]
+### Ülejäänud nädalad
+Rohkem me enam eriti uusi koduseid ülesandeid ei teinud, valmistusime interaktsioonidisaini ja infosüsteemide eksamiteks (esitlusteks). Vahepeal oli see päris stressirohke, kuna pikad dokumendid tuli kõik üle vaadata ning arutada, millest ja kuidas esitluses rääkida. Õnneks saime kõigega lõpuks hakkama. Kuigi me tegime terve semestri jooksul jooksvalt kõik ülesanded ära, jäi meil ikka lõpus kuidagi aega puudu, mistõttu pidime viimistlemise ja esitlustega palju kiirustama. Samuti ei eeldanud me, et esitluste ettevalmistamiseks nii palju aega võib kuluda, seega oleksime potentsiaalselt saanud paar päeva varem nendega tegelema hakata. Aga üldiselt läks kõik lõpus hästi ning suutsime ka stressirohkes olukorras meeskonnana toime tulla.
 
-Iga päeva lõpus kirjutab igaüks enda kohta päevikusse päeva peamise sündmuse, avastuse, kogemuse, nurjumise, ... koos analüüsiga, mida ta sellest õppis (vt eespool Kolbi mudelit).
+[MARTIN] [ROLAND] [ANETTE] [ÕNNE] [CAROLINA]
 
 
 ## ARENDUS# 
